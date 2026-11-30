@@ -8498,5 +8498,25 @@
    "is_day": 1
   },
   "fixe_le": "2026-11-30T01:54:05.726Z"
+ },
+ "NEW YORK+2026-11-30": {
+  "id": "schiele-autoportrait-1911",
+  "artiste": "Egon Schiele",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, la nudité nerveuse de ce dessin fait frissonner.",
+  "meteo": {
+   "temp": 10,
+   "temp_ressentie": 6,
+   "temp_max": 14,
+   "temp_min": 3,
+   "precip_mm": 15,
+   "neige_cm": 0,
+   "nuages_pct": 60,
+   "vent_kmh": 15,
+   "humidite_pct": 80,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-11-30T11:28:20.230Z"
  }
 }
