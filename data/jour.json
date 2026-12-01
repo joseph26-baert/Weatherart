@@ -1,144 +1,4 @@
 {
- "TOKYO+2026-10-01": {
-  "id": "kandinsky-paysage-deux-peupliers",
-  "artiste": "Vassily Kandinsky",
-  "categorie": "abstrait",
-  "echo": "Sous ce soleil, les jaunes et les rouges de Kandinsky chantent.",
-  "meteo": {
-   "temp": 25,
-   "temp_ressentie": 27,
-   "temp_max": 29,
-   "temp_min": 18,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 30,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-09-30T19:12:19.712Z"
- },
- "GENÈVE+2026-10-01": {
-  "id": "gentileschi-esther-devant-assuerus",
-  "artiste": "Artemisia Gentileschi",
-  "categorie": "figuratif",
-  "echo": "Sous ce ciel dramatique, l'évanouissement d'Esther.",
-  "meteo": {
-   "temp": 20,
-   "temp_ressentie": 21,
-   "temp_max": 24,
-   "temp_min": 18,
-   "precip_mm": 12,
-   "neige_cm": 0,
-   "nuages_pct": 100,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-09-30T23:43:18.964Z"
- },
- "PARIS+2026-10-01": {
-  "id": "vermeer-la-ruelle",
-  "artiste": "Johannes Vermeer",
-  "categorie": "figuratif",
-  "echo": "Par cette douceur, on s'assiérait sur le seuil comme cette femme qui coud.",
-  "meteo": {
-   "temp": 19,
-   "temp_ressentie": 18,
-   "temp_max": 20,
-   "temp_min": 17,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 70,
-   "vent_kmh": 10,
-   "humidite_pct": 70,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-09-30T23:43:18.964Z"
- },
- "LONDRES+2026-10-01": {
-  "id": "af-klint-retable-1",
-  "artiste": "Hilma af Klint",
-  "categorie": "abstrait",
-  "echo": "Sous ce soleil, le disque d'or de Hilma af Klint brille au sommet.",
-  "meteo": {
-   "temp": 18,
-   "temp_ressentie": 16,
-   "temp_max": 21,
-   "temp_min": 15,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 20,
-   "vent_kmh": 10,
-   "humidite_pct": 50,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-09-30T23:43:18.964Z"
- },
- "ROME+2026-10-01": {
-  "id": "millet-l-homme-a-la-houe",
-  "artiste": "Jean-François Millet",
-  "categorie": "figuratif",
-  "echo": "Par cette chaleur, on comprend cet homme qui s'appuie sur sa houe.",
-  "meteo": {
-   "temp": 23,
-   "temp_ressentie": 24,
-   "temp_max": 28,
-   "temp_min": 17,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 10,
-   "vent_kmh": 5,
-   "humidite_pct": 60,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-09-30T23:43:18.964Z"
- },
- "AMSTERDAM+2026-10-01": {
-  "id": "degas-chez-la-modiste",
-  "artiste": "Edgar Degas",
-  "categorie": "figuratif",
-  "echo": "Sous ce ciel gris, la lumière douce de la vitrine paraît familière.",
-  "meteo": {
-   "temp": 19,
-   "temp_ressentie": 19,
-   "temp_max": 20,
-   "temp_min": 16,
-   "precip_mm": 2.5,
-   "neige_cm": 0,
-   "nuages_pct": 80,
-   "vent_kmh": 15,
-   "humidite_pct": 80,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-09-30T23:43:18.964Z"
- },
- "NEW YORK+2026-10-01": {
-  "id": "cezanne-nature-morte-aux-pommes-getty",
-  "artiste": "Paul Cézanne",
-  "categorie": "figuratif",
-  "echo": "Sous ce ciel gris, la lumière calme de Cézanne sur les fruits.",
-  "meteo": {
-   "temp": 20,
-   "temp_ressentie": 22,
-   "temp_max": 23,
-   "temp_min": 17,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 100,
-   "vent_kmh": 10,
-   "humidite_pct": 90,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-01T05:43:37.795Z"
- },
  "TOKYO+2026-10-02": {
   "id": "turner-rome-moderne",
   "artiste": "Joseph Mallord William Turner",
@@ -8518,5 +8378,125 @@
    "is_day": 1
   },
   "fixe_le": "2026-11-30T11:28:20.230Z"
+ },
+ "GENÈVE+2026-12-01": {
+  "id": "hammershoi-clair-de-lune-strandgade",
+  "artiste": "Vilhelm Hammershøi",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, le silence de cet intérieur nordique paraît très proche.",
+  "meteo": {
+   "temp": 7,
+   "temp_ressentie": 5,
+   "temp_max": 8,
+   "temp_min": 4,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 0,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-01T01:50:27.796Z"
+ },
+ "PARIS+2026-12-01": {
+  "id": "bahram-gur-pavillon-noir",
+  "artiste": "Anonyme (Hérat), texte de Nizami",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, un pavillon chaud et une histoire à écouter.",
+  "meteo": {
+   "temp": 6,
+   "temp_ressentie": 3,
+   "temp_max": 8,
+   "temp_min": 4,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 10,
+   "humidite_pct": 90,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-01T01:50:27.796Z"
+ },
+ "LONDRES+2026-12-01": {
+  "id": "monet-charing-cross-bridge",
+  "artiste": "Claude Monet",
+  "categorie": "figuratif",
+  "echo": "Par ce temps humide, tout devient mauve comme chez Monet.",
+  "meteo": {
+   "temp": 12,
+   "temp_ressentie": 10,
+   "temp_max": 14,
+   "temp_min": 11,
+   "precip_mm": 4,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 20,
+   "humidite_pct": 90,
+   "code_wmo": 53,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-01T01:50:27.796Z"
+ },
+ "ROME+2026-12-01": {
+  "id": "poussin-la-mort-de-germanicus",
+  "artiste": "Nicolas Poussin",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, cette scène de deuil antique est de saison.",
+  "meteo": {
+   "temp": 9,
+   "temp_ressentie": 7,
+   "temp_max": 11,
+   "temp_min": 6,
+   "precip_mm": 0.5,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 5,
+   "humidite_pct": 70,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-01T01:50:27.797Z"
+ },
+ "TOKYO+2026-12-01": {
+  "id": "mondrian-composition-ii-rouge-bleu-jaune",
+  "artiste": "Piet Mondrian",
+  "categorie": "abstrait",
+  "echo": "Sous ce soleil, ce rouge éclate et ces lignes noires tiennent tout.",
+  "meteo": {
+   "temp": 13,
+   "temp_ressentie": 11,
+   "temp_max": 19,
+   "temp_min": 4,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 0,
+   "vent_kmh": 0,
+   "humidite_pct": 60,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-01T01:50:27.797Z"
+ },
+ "AMSTERDAM+2026-12-01": {
+  "id": "malevitch-croix-noire",
+  "artiste": "Kazimir Malevitch",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, la Croix noire ne demande rien.",
+  "meteo": {
+   "temp": 6,
+   "temp_ressentie": 1,
+   "temp_max": 7,
+   "temp_min": 5,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 25,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-01T01:50:27.797Z"
  }
 }
