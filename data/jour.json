@@ -8518,5 +8518,25 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-04T09:37:45.371Z"
+ },
+ "TOKYO+2026-12-05": {
+  "id": "kandinsky-cercles-dans-un-cercle",
+  "artiste": "Vassily Kandinsky",
+  "categorie": "abstrait",
+  "echo": "Sous ce soleil, les faisceaux du tableau traversent les cercles comme des rayons.",
+  "meteo": {
+   "temp": 12,
+   "temp_ressentie": 10,
+   "temp_max": 16,
+   "temp_min": 5,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 20,
+   "vent_kmh": 5,
+   "humidite_pct": 70,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-04T18:58:52.621Z"
  }
 }
