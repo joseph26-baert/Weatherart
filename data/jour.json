@@ -1,144 +1,4 @@
 {
- "TOKYO+2026-10-04": {
-  "id": "sisley-eglise-de-moret-le-soir",
-  "artiste": "Alfred Sisley",
-  "categorie": "figuratif",
-  "echo": "Par cette douceur de fin de journée, la place de Moret.",
-  "meteo": {
-   "temp": 20,
-   "temp_ressentie": 20,
-   "temp_max": 22,
-   "temp_min": 16,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 50,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 1,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-03T17:54:02.031Z"
- },
- "GENÈVE+2026-10-04": {
-  "id": "taeuber-arp-composition-verticale-horizontale",
-  "artiste": "Sophie Taeuber-Arp",
-  "categorie": "abstrait",
-  "echo": "Par cette douceur, ce tissu de couleurs est chaud sans être lourd.",
-  "meteo": {
-   "temp": 19,
-   "temp_ressentie": 21,
-   "temp_max": 23,
-   "temp_min": 15,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 90,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-04T00:32:58.132Z"
- },
- "PARIS+2026-10-04": {
-  "id": "degas-chez-la-modiste",
-  "artiste": "Edgar Degas",
-  "categorie": "figuratif",
-  "echo": "Sous ce ciel gris, la lumière douce de la vitrine paraît familière.",
-  "meteo": {
-   "temp": 19,
-   "temp_ressentie": 18,
-   "temp_max": 24,
-   "temp_min": 13,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 40,
-   "vent_kmh": 10,
-   "humidite_pct": 60,
-   "code_wmo": 2,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-04T00:32:58.132Z"
- },
- "LONDRES+2026-10-04": {
-  "id": "jawlensky-variation-arbres",
-  "artiste": "Alexej von Jawlensky",
-  "categorie": "abstrait",
-  "echo": "Par cette douceur, ces pastels de Jawlensky sont exactement le temps qu'il fait.",
-  "meteo": {
-   "temp": 18,
-   "temp_ressentie": 18,
-   "temp_max": 22,
-   "temp_min": 14,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 20,
-   "vent_kmh": 5,
-   "humidite_pct": 60,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-04T00:32:58.132Z"
- },
- "ROME+2026-10-04": {
-  "id": "holzel-composition-abstraite-paysage",
-  "artiste": "Adolf Hölzel",
-  "categorie": "abstrait",
-  "echo": "Un ciel qui change, un vitrail qui bouge.",
-  "meteo": {
-   "temp": 23,
-   "temp_ressentie": 24,
-   "temp_max": 27,
-   "temp_min": 18,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 40,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 2,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-04T00:32:58.132Z"
- },
- "AMSTERDAM+2026-10-04": {
-  "id": "hammershoi-soleil-sur-le-plancher",
-  "artiste": "Vilhelm Hammershøi",
-  "categorie": "figuratif",
-  "echo": "Ce soleil d'aujourd'hui, entrant par une fenêtre, dessine les mêmes rectangles sur le sol.",
-  "meteo": {
-   "temp": 18,
-   "temp_ressentie": 18,
-   "temp_max": 20,
-   "temp_min": 16,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 50,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 1,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-04T00:32:58.132Z"
- },
- "NEW YORK+2026-10-04": {
-  "id": "guo-xi-vieux-arbres-lointain-plat",
-  "artiste": "Guo Xi",
-  "categorie": "figuratif",
-  "echo": "Un jour d'automne, ces arbres nus et ce lointain.",
-  "meteo": {
-   "temp": 15,
-   "temp_ressentie": 14,
-   "temp_max": 17,
-   "temp_min": 12,
-   "precip_mm": 0.5,
-   "neige_cm": 0,
-   "nuages_pct": 100,
-   "vent_kmh": 10,
-   "humidite_pct": 80,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-04T06:47:57.310Z"
- },
  "TOKYO+2026-10-05": {
   "id": "holzel-composition-abstraite-paysage",
   "artiste": "Adolf Hölzel",
@@ -8538,5 +8398,125 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-03T18:03:22.322Z"
+ },
+ "GENÈVE+2026-12-04": {
+  "id": "lundstrom-composition-2",
+  "artiste": "Vilhelm Lundstrøm",
+  "categorie": "abstrait",
+  "echo": "Sous ce ciel couvert, cette grande forme sobre paraît solide et rassurante.",
+  "meteo": {
+   "temp": 5,
+   "temp_ressentie": 3,
+   "temp_max": 6,
+   "temp_min": 3,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 5,
+   "humidite_pct": 90,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-04T09:37:45.371Z"
+ },
+ "PARIS+2026-12-04": {
+  "id": "hammershoi-clair-de-lune-strandgade",
+  "artiste": "Vilhelm Hammershøi",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, le silence de cet intérieur nordique paraît très proche.",
+  "meteo": {
+   "temp": 7,
+   "temp_ressentie": 5,
+   "temp_max": 8,
+   "temp_min": 6,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 5,
+   "humidite_pct": 90,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-04T09:37:45.371Z"
+ },
+ "LONDRES+2026-12-04": {
+  "id": "guo-xi-vieux-arbres-lointain-plat",
+  "artiste": "Guo Xi",
+  "categorie": "figuratif",
+  "echo": "Une journée calme, lointaine, à la manière des Song.",
+  "meteo": {
+   "temp": 12,
+   "temp_ressentie": 11,
+   "temp_max": 13,
+   "temp_min": 11,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 5,
+   "humidite_pct": 90,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-04T09:37:45.371Z"
+ },
+ "ROME+2026-12-04": {
+  "id": "hammershoi-soleil-sur-le-plancher",
+  "artiste": "Vilhelm Hammershøi",
+  "categorie": "figuratif",
+  "echo": "Ce soleil d'aujourd'hui, entrant par une fenêtre, dessine les mêmes rectangles sur le sol.",
+  "meteo": {
+   "temp": 5,
+   "temp_ressentie": 3,
+   "temp_max": 11,
+   "temp_min": -1,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 10,
+   "vent_kmh": 5,
+   "humidite_pct": 70,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-04T09:37:45.371Z"
+ },
+ "NEW YORK+2026-12-04": {
+  "id": "friedrich-deux-hommes-lune",
+  "artiste": "Caspar David Friedrich",
+  "categorie": "figuratif",
+  "echo": "Sous ce ciel voilé, la lumière tamisée du tableau paraît très familière.",
+  "meteo": {
+   "temp": 11,
+   "temp_ressentie": 9,
+   "temp_max": 15,
+   "temp_min": 6,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 10,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-04T09:37:45.371Z"
+ },
+ "AMSTERDAM+2026-12-04": {
+  "id": "freundlich-composition-1937",
+  "artiste": "Otto Freundlich",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, ces formes de pierre paraissent encore plus graves.",
+  "meteo": {
+   "temp": 8,
+   "temp_ressentie": 6,
+   "temp_max": 9,
+   "temp_min": 7,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 10,
+   "humidite_pct": 90,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-04T09:37:45.371Z"
  }
 }
