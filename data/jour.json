@@ -1,144 +1,4 @@
 {
- "TOKYO+2026-10-05": {
-  "id": "holzel-composition-abstraite-paysage",
-  "artiste": "Adolf Hölzel",
-  "categorie": "abstrait",
-  "echo": "Sous ce soleil, ces éclats de couleur brillent comme un vitrail.",
-  "meteo": {
-   "temp": 21,
-   "temp_ressentie": 22,
-   "temp_max": 23,
-   "temp_min": 17,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 50,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 1,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-04T18:07:10.310Z"
- },
- "GENÈVE+2026-10-05": {
-  "id": "sisley-eglise-de-moret-le-soir",
-  "artiste": "Alfred Sisley",
-  "categorie": "figuratif",
-  "echo": "Par cette douceur de fin de journée, la place de Moret.",
-  "meteo": {
-   "temp": 19,
-   "temp_ressentie": 20,
-   "temp_max": 24,
-   "temp_min": 13,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 50,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 1,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-05T00:50:58.080Z"
- },
- "PARIS+2026-10-05": {
-  "id": "kandinsky-paysage-deux-peupliers",
-  "artiste": "Vassily Kandinsky",
-  "categorie": "abstrait",
-  "echo": "Sous ce soleil, les jaunes et les rouges de Kandinsky chantent.",
-  "meteo": {
-   "temp": 19,
-   "temp_ressentie": 18,
-   "temp_max": 24,
-   "temp_min": 14,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 50,
-   "vent_kmh": 5,
-   "humidite_pct": 50,
-   "code_wmo": 1,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-05T00:50:58.080Z"
- },
- "LONDRES+2026-10-05": {
-  "id": "monet-meule-soleil-dans-la-brume",
-  "artiste": "Claude Monet",
-  "categorie": "figuratif",
-  "echo": "Par cette douceur d'automne, cette lumière rose est de saison.",
-  "meteo": {
-   "temp": 18,
-   "temp_ressentie": 18,
-   "temp_max": 22,
-   "temp_min": 13,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 50,
-   "vent_kmh": 10,
-   "humidite_pct": 70,
-   "code_wmo": 1,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-05T00:50:58.080Z"
- },
- "ROME+2026-10-05": {
-  "id": "gentileschi-esther-devant-assuerus",
-  "artiste": "Artemisia Gentileschi",
-  "categorie": "figuratif",
-  "echo": "Par cette chaleur, on comprend le malaise de la reine.",
-  "meteo": {
-   "temp": 22,
-   "temp_ressentie": 23,
-   "temp_max": 26,
-   "temp_min": 16,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 80,
-   "vent_kmh": 5,
-   "humidite_pct": 60,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-05T00:50:58.080Z"
- },
- "AMSTERDAM+2026-10-05": {
-  "id": "jawlensky-variation-arbres",
-  "artiste": "Alexej von Jawlensky",
-  "categorie": "abstrait",
-  "echo": "Par cette douceur, ces pastels de Jawlensky sont exactement le temps qu'il fait.",
-  "meteo": {
-   "temp": 18,
-   "temp_ressentie": 17,
-   "temp_max": 21,
-   "temp_min": 14,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 60,
-   "vent_kmh": 15,
-   "humidite_pct": 70,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-05T00:50:58.080Z"
- },
- "NEW YORK+2026-10-05": {
-  "id": "leger-la-ville",
-  "artiste": "Fernand Léger",
-  "categorie": "abstrait",
-  "echo": "Sous ce soleil, la ville de Léger claque comme une affiche.",
-  "meteo": {
-   "temp": 17,
-   "temp_ressentie": 15,
-   "temp_max": 22,
-   "temp_min": 10,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 10,
-   "vent_kmh": 20,
-   "humidite_pct": 60,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-05T06:57:05.247Z"
- },
  "TOKYO+2026-10-06": {
   "id": "klee-senecio",
   "artiste": "Paul Klee",
@@ -8538,5 +8398,105 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-04T18:58:52.621Z"
+ },
+ "GENÈVE+2026-12-05": {
+  "id": "modigliani-lipchitz",
+  "artiste": "Amedeo Modigliani",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, la chaleur discrète de ce couple fait du bien.",
+  "meteo": {
+   "temp": 5,
+   "temp_ressentie": 2,
+   "temp_max": 6,
+   "temp_min": 3,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 5,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-05T01:44:21.991Z"
+ },
+ "PARIS+2026-12-05": {
+  "id": "klee-en-rythme",
+  "artiste": "Paul Klee",
+  "categorie": "abstrait",
+  "echo": "Sous ce ciel gris, ce rythme de gris et de blancs semble battre la mesure.",
+  "meteo": {
+   "temp": 5,
+   "temp_ressentie": 3,
+   "temp_max": 7,
+   "temp_min": 4,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 5,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-05T01:44:21.991Z"
+ },
+ "LONDRES+2026-12-05": {
+  "id": "hammershoi-clair-de-lune-strandgade",
+  "artiste": "Vilhelm Hammershøi",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, le silence de cet intérieur nordique paraît très proche.",
+  "meteo": {
+   "temp": 9,
+   "temp_ressentie": 8,
+   "temp_max": 11,
+   "temp_min": 8,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 5,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-05T01:44:21.991Z"
+ },
+ "ROME+2026-12-05": {
+  "id": "mondrian-composition-no1-gris-rouge",
+  "artiste": "Piet Mondrian",
+  "categorie": "abstrait",
+  "echo": "Par ce froid clair, la rigueur de Mondrian réchauffe par sa seule touche de rouge.",
+  "meteo": {
+   "temp": 6,
+   "temp_ressentie": 3,
+   "temp_max": 11,
+   "temp_min": -1,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 0,
+   "vent_kmh": 5,
+   "humidite_pct": 70,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-05T01:44:21.991Z"
+ },
+ "AMSTERDAM+2026-12-05": {
+  "id": "mondrian-arbre-gris",
+  "artiste": "Piet Mondrian",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, les branches nues dessinent des grilles dans le ciel.",
+  "meteo": {
+   "temp": 7,
+   "temp_ressentie": 5,
+   "temp_max": 8,
+   "temp_min": 6,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 5,
+   "humidite_pct": 90,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-05T01:44:21.991Z"
  }
 }
