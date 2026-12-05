@@ -8498,5 +8498,25 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-05T01:44:21.991Z"
+ },
+ "NEW YORK+2026-12-05": {
+  "id": "malevitch-carre-noir-et-carre-rouge",
+  "artiste": "Kazimir Malevitch",
+  "categorie": "abstrait",
+  "echo": "Par ce temps clair, deux carrés suffisent à faire un tableau.",
+  "meteo": {
+   "temp": 15,
+   "temp_ressentie": 14,
+   "temp_max": 19,
+   "temp_min": 8,
+   "precip_mm": 0.5,
+   "neige_cm": 0,
+   "nuages_pct": 50,
+   "vent_kmh": 10,
+   "humidite_pct": 90,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-05T10:34:54.469Z"
  }
 }
