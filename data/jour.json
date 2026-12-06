@@ -1,144 +1,4 @@
 {
- "TOKYO+2026-10-06": {
-  "id": "klee-senecio",
-  "artiste": "Paul Klee",
-  "categorie": "abstrait",
-  "echo": "Par cette chaleur, ces rouges et ces orange sont de saison.",
-  "meteo": {
-   "temp": 23,
-   "temp_ressentie": 25,
-   "temp_max": 26,
-   "temp_min": 20,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 60,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 1,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-05T15:56:14.095Z"
- },
- "GENÈVE+2026-10-06": {
-  "id": "klee-insula-dulcamara",
-  "artiste": "Paul Klee",
-  "categorie": "abstrait",
-  "echo": "Par cette douceur, on aborde l'île douce-amère de Klee.",
-  "meteo": {
-   "temp": 19,
-   "temp_ressentie": 19,
-   "temp_max": 25,
-   "temp_min": 11,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 30,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-05T22:34:49.876Z"
- },
- "PARIS+2026-10-06": {
-  "id": "turner-rome-moderne",
-  "artiste": "Joseph Mallord William Turner",
-  "categorie": "figuratif",
-  "echo": "Par cette douceur dorée, Rome fond dans la lumière.",
-  "meteo": {
-   "temp": 19,
-   "temp_ressentie": 18,
-   "temp_max": 24,
-   "temp_min": 12,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 30,
-   "vent_kmh": 5,
-   "humidite_pct": 50,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-05T22:34:49.876Z"
- },
- "ROME+2026-10-06": {
-  "id": "cassatt-le-bain-de-l-enfant",
-  "artiste": "Mary Cassatt",
-  "categorie": "figuratif",
-  "echo": "Un jour de pluie, ce moment de tendresse à la maison.",
-  "meteo": {
-   "temp": 19,
-   "temp_ressentie": 20,
-   "temp_max": 20,
-   "temp_min": 18,
-   "precip_mm": 11,
-   "neige_cm": 0,
-   "nuages_pct": 100,
-   "vent_kmh": 5,
-   "humidite_pct": 90,
-   "code_wmo": 61,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-05T22:34:49.876Z"
- },
- "AMSTERDAM+2026-10-06": {
-  "id": "torres-garcia-composition-universelle",
-  "artiste": "Joaquín Torres-García",
-  "categorie": "abstrait",
-  "echo": "Par cette douceur, on prend le temps de déchiffrer chaque case.",
-  "meteo": {
-   "temp": 19,
-   "temp_ressentie": 20,
-   "temp_max": 21,
-   "temp_min": 17,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 90,
-   "vent_kmh": 5,
-   "humidite_pct": 80,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-05T22:34:49.877Z"
- },
- "LONDRES+2026-10-06": {
-  "id": "vermeer-la-ruelle",
-  "artiste": "Johannes Vermeer",
-  "categorie": "figuratif",
-  "echo": "Par cette douceur, on s'assiérait sur le seuil comme cette femme qui coud.",
-  "meteo": {
-   "temp": 19,
-   "temp_ressentie": 19,
-   "temp_max": 21,
-   "temp_min": 15,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 70,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-06T02:55:09.806Z"
- },
- "NEW YORK+2026-10-06": {
-  "id": "sisley-eglise-de-moret-le-soir",
-  "artiste": "Alfred Sisley",
-  "categorie": "figuratif",
-  "echo": "Par ce temps clair, la lumière rasante sur la pierre.",
-  "meteo": {
-   "temp": 13,
-   "temp_ressentie": 9,
-   "temp_max": 17,
-   "temp_min": 7,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 0,
-   "vent_kmh": 15,
-   "humidite_pct": 40,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-06T10:09:15.288Z"
- },
  "TOKYO+2026-10-07": {
   "id": "vangogh-oliviers-mia",
   "artiste": "Vincent van Gogh",
@@ -8538,5 +8398,105 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-05T19:12:39.098Z"
+ },
+ "GENÈVE+2026-12-06": {
+  "id": "freundlich-composition-1937",
+  "artiste": "Otto Freundlich",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, ces formes de pierre paraissent encore plus graves.",
+  "meteo": {
+   "temp": 4,
+   "temp_ressentie": 1,
+   "temp_max": 5,
+   "temp_min": 3,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 10,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-06T01:38:26.557Z"
+ },
+ "PARIS+2026-12-06": {
+  "id": "malevitch-carre-noir",
+  "artiste": "Kazimir Malevitch",
+  "categorie": "abstrait",
+  "echo": "Sous ce ciel plombé, le noir de Malevitch est de saison.",
+  "meteo": {
+   "temp": 4,
+   "temp_ressentie": 1,
+   "temp_max": 5,
+   "temp_min": 2,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 5,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-06T01:38:26.557Z"
+ },
+ "LONDRES+2026-12-06": {
+  "id": "lundstrom-composition-1",
+  "artiste": "Vilhelm Lundstrøm",
+  "categorie": "abstrait",
+  "echo": "Ce froid sec va bien à cette œuvre sans fioritures.",
+  "meteo": {
+   "temp": 10,
+   "temp_ressentie": 8,
+   "temp_max": 10,
+   "temp_min": 9,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 5,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-06T01:38:26.557Z"
+ },
+ "ROME+2026-12-06": {
+  "id": "moholy-nagy-composition-a-xx",
+  "artiste": "László Moholy-Nagy",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, ce constructivisme calme convient.",
+  "meteo": {
+   "temp": 7,
+   "temp_ressentie": 5,
+   "temp_max": 13,
+   "temp_min": 0,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 0,
+   "vent_kmh": 5,
+   "humidite_pct": 60,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-06T01:38:26.557Z"
+ },
+ "AMSTERDAM+2026-12-06": {
+  "id": "hammershoi-soir-dans-le-salon",
+  "artiste": "Vilhelm Hammershøi",
+  "categorie": "figuratif",
+  "echo": "Sous ce ciel gris, ces gris-là paraissent presque chaleureux.",
+  "meteo": {
+   "temp": 7,
+   "temp_ressentie": 5,
+   "temp_max": 8,
+   "temp_min": 6,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 5,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-06T01:38:26.557Z"
  }
 }
