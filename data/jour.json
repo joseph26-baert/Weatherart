@@ -8498,5 +8498,25 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-06T01:38:26.557Z"
+ },
+ "NEW YORK+2026-12-06": {
+  "id": "bahram-gur-pavillon-noir",
+  "artiste": "Anonyme (Hérat), texte de Nizami",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, un pavillon chaud et une histoire à écouter.",
+  "meteo": {
+   "temp": 7,
+   "temp_ressentie": 4,
+   "temp_max": 11,
+   "temp_min": 4,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 15,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-06T10:14:25.950Z"
  }
 }
