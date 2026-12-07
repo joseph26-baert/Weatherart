@@ -1,144 +1,4 @@
 {
- "TOKYO+2026-10-07": {
-  "id": "vangogh-oliviers-mia",
-  "artiste": "Vincent van Gogh",
-  "categorie": "figuratif",
-  "echo": "Sous ce soleil, ces troncs tordus ondulent dans la chaleur.",
-  "meteo": {
-   "temp": 22,
-   "temp_ressentie": 21,
-   "temp_max": 25,
-   "temp_min": 17,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 20,
-   "vent_kmh": 5,
-   "humidite_pct": 50,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-06T17:09:30.683Z"
- },
- "GENÈVE+2026-10-07": {
-  "id": "cassatt-le-bain-de-l-enfant",
-  "artiste": "Mary Cassatt",
-  "categorie": "figuratif",
-  "echo": "Un jour de pluie, ce moment de tendresse à la maison.",
-  "meteo": {
-   "temp": 17,
-   "temp_ressentie": 18,
-   "temp_max": 20,
-   "temp_min": 14,
-   "precip_mm": 14,
-   "neige_cm": 0,
-   "nuages_pct": 100,
-   "vent_kmh": 0,
-   "humidite_pct": 80,
-   "code_wmo": 63,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-06T22:37:09.909Z"
- },
- "PARIS+2026-10-07": {
-  "id": "mondrian-composition-10-jetee-et-ocean",
-  "artiste": "Piet Mondrian",
-  "categorie": "abstrait",
-  "echo": "Aujourd'hui, sous la pluie de Paris, ce tableau prend une lumière différente.",
-  "meteo": {
-   "temp": 17,
-   "temp_ressentie": 17,
-   "temp_max": 21,
-   "temp_min": 14,
-   "precip_mm": 12.5,
-   "neige_cm": 0,
-   "nuages_pct": 100,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 63,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-06T22:37:09.909Z"
- },
- "ROME+2026-10-07": {
-  "id": "sargent-madame-x",
-  "artiste": "John Singer Sargent",
-  "categorie": "figuratif",
-  "echo": "Par cette chaleur, on comprend la peau pâle et les épaules nues.",
-  "meteo": {
-   "temp": 23,
-   "temp_ressentie": 23,
-   "temp_max": 26,
-   "temp_min": 18,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 90,
-   "vent_kmh": 10,
-   "humidite_pct": 60,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-06T22:37:09.909Z"
- },
- "AMSTERDAM+2026-10-07": {
-  "id": "lundstrom-composition-2",
-  "artiste": "Vilhelm Lundstrøm",
-  "categorie": "abstrait",
-  "echo": "Sous ce ciel couvert, cette grande forme sobre paraît solide et rassurante.",
-  "meteo": {
-   "temp": 19,
-   "temp_ressentie": 18,
-   "temp_max": 22,
-   "temp_min": 16,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 70,
-   "vent_kmh": 10,
-   "humidite_pct": 70,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-06T22:37:09.909Z"
- },
- "LONDRES+2026-10-07": {
-  "id": "sisley-inondation-port-marly-1872",
-  "artiste": "Alfred Sisley",
-  "categorie": "figuratif",
-  "echo": "Après les pluies d'aujourd'hui, on pense à cette eau montée tranquillement jusqu'aux portes.",
-  "meteo": {
-   "temp": 14,
-   "temp_ressentie": 13,
-   "temp_max": 18,
-   "temp_min": 11,
-   "precip_mm": 15,
-   "neige_cm": 0,
-   "nuages_pct": 90,
-   "vent_kmh": 15,
-   "humidite_pct": 90,
-   "code_wmo": 63,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-07T02:18:24.760Z"
- },
- "NEW YORK+2026-10-07": {
-  "id": "lissitzky-proun-19d",
-  "artiste": "El Lissitzky",
-  "categorie": "abstrait",
-  "echo": "Par ce temps clair, ces volumes flottent dans un air parfaitement net.",
-  "meteo": {
-   "temp": 14,
-   "temp_ressentie": 12,
-   "temp_max": 18,
-   "temp_min": 6,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 0,
-   "vent_kmh": 10,
-   "humidite_pct": 70,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-07T10:09:38.420Z"
- },
  "TOKYO+2026-10-08": {
   "id": "monet-meule-soleil-dans-la-brume",
   "artiste": "Claude Monet",
@@ -8538,5 +8398,105 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-06T19:14:25.132Z"
+ },
+ "GENÈVE+2026-12-07": {
+  "id": "mondrian-arbre-gris",
+  "artiste": "Piet Mondrian",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, les branches nues dessinent des grilles dans le ciel.",
+  "meteo": {
+   "temp": 3,
+   "temp_ressentie": 0,
+   "temp_max": 4,
+   "temp_min": 2,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 5,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-07T01:50:49.145Z"
+ },
+ "PARIS+2026-12-07": {
+  "id": "rembrandt-lucrece",
+  "artiste": "Rembrandt",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, ces ors et ces ombres réchauffent à peine.",
+  "meteo": {
+   "temp": 1,
+   "temp_ressentie": -2,
+   "temp_max": 3,
+   "temp_min": 0,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 5,
+   "humidite_pct": 90,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-07T01:50:49.145Z"
+ },
+ "LONDRES+2026-12-07": {
+  "id": "marc-le-taureau",
+  "artiste": "Franz Marc",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, l'animal de Marc se ramasse comme nous.",
+  "meteo": {
+   "temp": 8,
+   "temp_ressentie": 5,
+   "temp_max": 9,
+   "temp_min": 7,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 5,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-07T01:50:49.145Z"
+ },
+ "ROME+2026-12-07": {
+  "id": "friedrich-deux-hommes-lune",
+  "artiste": "Caspar David Friedrich",
+  "categorie": "figuratif",
+  "echo": "Le froid d'aujourd'hui invite à cette même immobilité recueillie.",
+  "meteo": {
+   "temp": 6,
+   "temp_ressentie": 3,
+   "temp_max": 11,
+   "temp_min": 1,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 80,
+   "vent_kmh": 5,
+   "humidite_pct": 60,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-07T01:50:49.145Z"
+ },
+ "AMSTERDAM+2026-12-07": {
+  "id": "klee-en-rythme",
+  "artiste": "Paul Klee",
+  "categorie": "abstrait",
+  "echo": "Sous ce ciel gris, ce rythme de gris et de blancs semble battre la mesure.",
+  "meteo": {
+   "temp": 7,
+   "temp_ressentie": 5,
+   "temp_max": 8,
+   "temp_min": 7,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 10,
+   "humidite_pct": 90,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-07T01:50:49.145Z"
  }
 }
