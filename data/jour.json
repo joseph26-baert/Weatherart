@@ -8498,5 +8498,25 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-07T01:50:49.145Z"
+ },
+ "NEW YORK+2026-12-07": {
+  "id": "mondrian-etude-pour-composition",
+  "artiste": "Piet Mondrian",
+  "categorie": "abstrait",
+  "echo": "Par ce froid clair, la rigueur de Mondrian semble évidente.",
+  "meteo": {
+   "temp": 12,
+   "temp_ressentie": 8,
+   "temp_max": 18,
+   "temp_min": 3,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 40,
+   "vent_kmh": 25,
+   "humidite_pct": 80,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-07T11:26:10.558Z"
  }
 }
