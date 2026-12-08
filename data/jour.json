@@ -8498,5 +8498,25 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-08T01:52:22.941Z"
+ },
+ "NEW YORK+2026-12-08": {
+  "id": "bosch-adoration-des-mages",
+  "artiste": "Jérôme Bosch",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, cette étable ouverte sur l'hiver flamand paraît très réelle.",
+  "meteo": {
+   "temp": 6,
+   "temp_ressentie": 2,
+   "temp_max": 9,
+   "temp_min": 2,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 0,
+   "vent_kmh": 10,
+   "humidite_pct": 70,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-08T13:06:16.583Z"
  }
 }
