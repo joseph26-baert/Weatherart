@@ -1,144 +1,4 @@
 {
- "TOKYO+2026-10-08": {
-  "id": "monet-meule-soleil-dans-la-brume",
-  "artiste": "Claude Monet",
-  "categorie": "figuratif",
-  "echo": "Par cette douceur d'automne, cette lumière rose est de saison.",
-  "meteo": {
-   "temp": 21,
-   "temp_ressentie": 21,
-   "temp_max": 24,
-   "temp_min": 15,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 0,
-   "vent_kmh": 5,
-   "humidite_pct": 60,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-07T17:47:14.720Z"
- },
- "GENÈVE+2026-10-08": {
-  "id": "mondrian-composition-10-jetee-et-ocean",
-  "artiste": "Piet Mondrian",
-  "categorie": "abstrait",
-  "echo": "Aujourd'hui, sous la pluie de Genève, ce tableau prend une lumière différente.",
-  "meteo": {
-   "temp": 15,
-   "temp_ressentie": 14,
-   "temp_max": 16,
-   "temp_min": 14,
-   "precip_mm": 6,
-   "neige_cm": 0,
-   "nuages_pct": 100,
-   "vent_kmh": 10,
-   "humidite_pct": 70,
-   "code_wmo": 80,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-07T23:01:53.419Z"
- },
- "PARIS+2026-10-08": {
-  "id": "dove-nature-symbolisee-2",
-  "artiste": "Arthur Dove",
-  "categorie": "abstrait",
-  "echo": "Sous ce ciel voilé, ces verts et ces bruns sont de saison.",
-  "meteo": {
-   "temp": 14,
-   "temp_ressentie": 10,
-   "temp_max": 16,
-   "temp_min": 11,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 40,
-   "vent_kmh": 15,
-   "humidite_pct": 60,
-   "code_wmo": 2,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-07T23:01:53.419Z"
- },
- "LONDRES+2026-10-08": {
-  "id": "kandinsky-paysage-deux-peupliers",
-  "artiste": "Vassily Kandinsky",
-  "categorie": "abstrait",
-  "echo": "Sous ce soleil, les jaunes et les rouges de Kandinsky chantent.",
-  "meteo": {
-   "temp": 12,
-   "temp_ressentie": 9,
-   "temp_max": 15,
-   "temp_min": 9,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 20,
-   "vent_kmh": 10,
-   "humidite_pct": 50,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-07T23:01:53.419Z"
- },
- "ROME+2026-10-08": {
-  "id": "marc-destins-d-animaux",
-  "artiste": "Franz Marc",
-  "categorie": "abstrait",
-  "echo": "Par ce temps d'orage, la forêt de Marc s'embrase dans le ciel.",
-  "meteo": {
-   "temp": 22,
-   "temp_ressentie": 24,
-   "temp_max": 23,
-   "temp_min": 20,
-   "precip_mm": 13,
-   "neige_cm": 0,
-   "nuages_pct": 90,
-   "vent_kmh": 10,
-   "humidite_pct": 80,
-   "code_wmo": 96,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-07T23:01:53.419Z"
- },
- "AMSTERDAM+2026-10-08": {
-  "id": "schiele-autoportrait-1911",
-  "artiste": "Egon Schiele",
-  "categorie": "figuratif",
-  "echo": "Sous ce ciel gris, l'inquiétude de Schiele trouve un écho.",
-  "meteo": {
-   "temp": 15,
-   "temp_ressentie": 11,
-   "temp_max": 16,
-   "temp_min": 13,
-   "precip_mm": 1.5,
-   "neige_cm": 0,
-   "nuages_pct": 60,
-   "vent_kmh": 20,
-   "humidite_pct": 60,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-07T23:01:53.419Z"
- },
- "NEW YORK+2026-10-08": {
-  "id": "af-klint-retable-1",
-  "artiste": "Hilma af Klint",
-  "categorie": "abstrait",
-  "echo": "Sous ce soleil, le disque d'or de Hilma af Klint brille au sommet.",
-  "meteo": {
-   "temp": 20,
-   "temp_ressentie": 17,
-   "temp_max": 25,
-   "temp_min": 13,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 10,
-   "vent_kmh": 15,
-   "humidite_pct": 50,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-08T10:27:07.309Z"
- },
  "TOKYO+2026-10-09": {
   "id": "vermeer-la-ruelle",
   "artiste": "Johannes Vermeer",
@@ -8518,5 +8378,125 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-07T11:26:10.558Z"
+ },
+ "GENÈVE+2026-12-08": {
+  "id": "rembrandt-lucrece",
+  "artiste": "Rembrandt",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, ces ors et ces ombres réchauffent à peine.",
+  "meteo": {
+   "temp": 3,
+   "temp_ressentie": 0,
+   "temp_max": 3,
+   "temp_min": 1,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 0,
+   "humidite_pct": 90,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-08T01:52:22.941Z"
+ },
+ "PARIS+2026-12-08": {
+  "id": "marc-le-taureau",
+  "artiste": "Franz Marc",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, l'animal de Marc se ramasse comme nous.",
+  "meteo": {
+   "temp": 2,
+   "temp_ressentie": -1,
+   "temp_max": 5,
+   "temp_min": 0,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 5,
+   "humidite_pct": 90,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-08T01:52:22.941Z"
+ },
+ "LONDRES+2026-12-08": {
+  "id": "bahram-gur-pavillon-noir",
+  "artiste": "Anonyme (Hérat), texte de Nizami",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, un pavillon chaud et une histoire à écouter.",
+  "meteo": {
+   "temp": 8,
+   "temp_ressentie": 5,
+   "temp_max": 10,
+   "temp_min": 6,
+   "precip_mm": 1,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 10,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-08T01:52:22.941Z"
+ },
+ "ROME+2026-12-08": {
+  "id": "taeuber-arp-composition-rectangles-cercles",
+  "artiste": "Sophie Taeuber-Arp",
+  "categorie": "abstrait",
+  "echo": "Un froid vif et propre, comme ces formes.",
+  "meteo": {
+   "temp": 6,
+   "temp_ressentie": 3,
+   "temp_max": 11,
+   "temp_min": 0,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 10,
+   "vent_kmh": 5,
+   "humidite_pct": 60,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-08T01:52:22.941Z"
+ },
+ "TOKYO+2026-12-08": {
+  "id": "malevitch-carre-noir-et-carre-rouge",
+  "artiste": "Kazimir Malevitch",
+  "categorie": "abstrait",
+  "echo": "Par ce temps clair, deux carrés suffisent à faire un tableau.",
+  "meteo": {
+   "temp": 15,
+   "temp_ressentie": 15,
+   "temp_max": 20,
+   "temp_min": 11,
+   "precip_mm": 2,
+   "neige_cm": 0,
+   "nuages_pct": 50,
+   "vent_kmh": 5,
+   "humidite_pct": 80,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-08T01:52:22.941Z"
+ },
+ "AMSTERDAM+2026-12-08": {
+  "id": "lundstrom-composition-2",
+  "artiste": "Vilhelm Lundstrøm",
+  "categorie": "abstrait",
+  "echo": "Sous ce ciel couvert, cette grande forme sobre paraît solide et rassurante.",
+  "meteo": {
+   "temp": 7,
+   "temp_ressentie": 3,
+   "temp_max": 8,
+   "temp_min": 6,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 15,
+   "humidite_pct": 90,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-08T01:52:22.941Z"
  }
 }
