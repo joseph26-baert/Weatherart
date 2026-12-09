@@ -1,144 +1,4 @@
 {
- "TOKYO+2026-10-09": {
-  "id": "vermeer-la-ruelle",
-  "artiste": "Johannes Vermeer",
-  "categorie": "figuratif",
-  "echo": "Par cette douceur, on s'assiérait sur le seuil comme cette femme qui coud.",
-  "meteo": {
-   "temp": 21,
-   "temp_ressentie": 22,
-   "temp_max": 24,
-   "temp_min": 15,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 10,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-08T17:51:01.352Z"
- },
- "GENÈVE+2026-10-09": {
-  "id": "lundstrom-composition-2",
-  "artiste": "Vilhelm Lundstrøm",
-  "categorie": "abstrait",
-  "echo": "Sous ce ciel couvert, cette grande forme sobre paraît solide et rassurante.",
-  "meteo": {
-   "temp": 14,
-   "temp_ressentie": 13,
-   "temp_max": 17,
-   "temp_min": 12,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 70,
-   "vent_kmh": 5,
-   "humidite_pct": 60,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-08T23:17:16.247Z"
- },
- "PARIS+2026-10-09": {
-  "id": "sargent-madame-x",
-  "artiste": "John Singer Sargent",
-  "categorie": "figuratif",
-  "echo": "Sous ce ciel gris, ce portrait en noir et blanc se suffit à lui-même.",
-  "meteo": {
-   "temp": 13,
-   "temp_ressentie": 11,
-   "temp_max": 16,
-   "temp_min": 10,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 100,
-   "vent_kmh": 10,
-   "humidite_pct": 70,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-08T23:17:16.247Z"
- },
- "LONDRES+2026-10-09": {
-  "id": "schiele-autoportrait-1911",
-  "artiste": "Egon Schiele",
-  "categorie": "figuratif",
-  "echo": "Sous ce ciel gris, l'inquiétude de Schiele trouve un écho.",
-  "meteo": {
-   "temp": 16,
-   "temp_ressentie": 14,
-   "temp_max": 18,
-   "temp_min": 11,
-   "precip_mm": 1,
-   "neige_cm": 0,
-   "nuages_pct": 70,
-   "vent_kmh": 20,
-   "humidite_pct": 80,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-08T23:17:16.247Z"
- },
- "ROME+2026-10-09": {
-  "id": "courbet-la-mer",
-  "artiste": "Gustave Courbet",
-  "categorie": "figuratif",
-  "echo": "Ce temps humide et bas est celui de Trouville chez Courbet.",
-  "meteo": {
-   "temp": 20,
-   "temp_ressentie": 22,
-   "temp_max": 21,
-   "temp_min": 18,
-   "precip_mm": 30.5,
-   "neige_cm": 0,
-   "nuages_pct": 100,
-   "vent_kmh": 5,
-   "humidite_pct": 90,
-   "code_wmo": 95,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-08T23:17:16.247Z"
- },
- "AMSTERDAM+2026-10-09": {
-  "id": "mondrian-composition-10-jetee-et-ocean",
-  "artiste": "Piet Mondrian",
-  "categorie": "abstrait",
-  "echo": "Ce temps humide et gris, c'est la plage de Domburg en hiver.",
-  "meteo": {
-   "temp": 14,
-   "temp_ressentie": 11,
-   "temp_max": 17,
-   "temp_min": 10,
-   "precip_mm": 19,
-   "neige_cm": 0,
-   "nuages_pct": 100,
-   "vent_kmh": 25,
-   "humidite_pct": 90,
-   "code_wmo": 63,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-08T23:17:16.247Z"
- },
- "NEW YORK+2026-10-09": {
-  "id": "hammershoi-soleil-sur-le-plancher",
-  "artiste": "Vilhelm Hammershøi",
-  "categorie": "figuratif",
-  "echo": "Ce soleil d'aujourd'hui, entrant par une fenêtre, dessine les mêmes rectangles sur le sol.",
-  "meteo": {
-   "temp": 17,
-   "temp_ressentie": 14,
-   "temp_max": 22,
-   "temp_min": 10,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 30,
-   "vent_kmh": 10,
-   "humidite_pct": 50,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-09T06:01:09.564Z"
- },
  "TOKYO+2026-10-10": {
   "id": "jawlensky-variation-arbres",
   "artiste": "Alexej von Jawlensky",
@@ -8518,5 +8378,125 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-08T13:06:16.583Z"
+ },
+ "GENÈVE+2026-12-09": {
+  "id": "durer-melencolia",
+  "artiste": "Albrecht Dürer",
+  "categorie": "figuratif",
+  "echo": "Un jour de pluie, on s'assied comme lui, le menton dans la main.",
+  "meteo": {
+   "temp": 2,
+   "temp_ressentie": 0,
+   "temp_max": 4,
+   "temp_min": 1,
+   "precip_mm": 1,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 0,
+   "humidite_pct": 90,
+   "code_wmo": 61,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-09T00:03:50.771Z"
+ },
+ "PARIS+2026-12-09": {
+  "id": "mondrian-arbre-gris",
+  "artiste": "Piet Mondrian",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, les branches nues dessinent des grilles dans le ciel.",
+  "meteo": {
+   "temp": 10,
+   "temp_ressentie": 8,
+   "temp_max": 11,
+   "temp_min": 4,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 10,
+   "humidite_pct": 90,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-09T00:03:50.771Z"
+ },
+ "LONDRES+2026-12-09": {
+  "id": "monet-gare-saint-lazare-train-de-normandie",
+  "artiste": "Claude Monet",
+  "categorie": "figuratif",
+  "echo": "Sous ce ciel gris, la vapeur de Monet monte vers le verre.",
+  "meteo": {
+   "temp": 12,
+   "temp_ressentie": 9,
+   "temp_max": 12,
+   "temp_min": 10,
+   "precip_mm": 1,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 15,
+   "humidite_pct": 90,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-09T00:03:50.771Z"
+ },
+ "ROME+2026-12-09": {
+  "id": "guo-xi-vieux-arbres-lointain-plat",
+  "artiste": "Guo Xi",
+  "categorie": "figuratif",
+  "echo": "Une journée calme, lointaine, à la manière des Song.",
+  "meteo": {
+   "temp": 6,
+   "temp_ressentie": 4,
+   "temp_max": 11,
+   "temp_min": 0,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 5,
+   "humidite_pct": 70,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-09T00:03:50.771Z"
+ },
+ "TOKYO+2026-12-09": {
+  "id": "sisley-inondation-port-marly-1872",
+  "artiste": "Alfred Sisley",
+  "categorie": "figuratif",
+  "echo": "Après les pluies d'aujourd'hui, on pense à cette eau montée tranquillement jusqu'aux portes.",
+  "meteo": {
+   "temp": 10,
+   "temp_ressentie": 9,
+   "temp_max": 12,
+   "temp_min": 8,
+   "precip_mm": 2.5,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 5,
+   "humidite_pct": 90,
+   "code_wmo": 53,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-09T00:03:50.771Z"
+ },
+ "AMSTERDAM+2026-12-09": {
+  "id": "caillebotte-rue-de-paris-temps-de-pluie",
+  "artiste": "Gustave Caillebotte",
+  "categorie": "figuratif",
+  "echo": "La pluie d'aujourd'hui donne aux trottoirs de la ville ce même éclat de miroir.",
+  "meteo": {
+   "temp": 10,
+   "temp_ressentie": 7,
+   "temp_max": 11,
+   "temp_min": 6,
+   "precip_mm": 1,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 25,
+   "humidite_pct": 90,
+   "code_wmo": 51,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-09T00:03:50.771Z"
  }
 }
