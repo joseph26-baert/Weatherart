@@ -8498,5 +8498,25 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-09T00:03:50.771Z"
+ },
+ "NEW YORK+2026-12-09": {
+  "id": "kliun-suprematisme-1915",
+  "artiste": "Ivan Kliun",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, ce suprématisme discret est de saison.",
+  "meteo": {
+   "temp": 6,
+   "temp_ressentie": 2,
+   "temp_max": 10,
+   "temp_min": 1,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 30,
+   "vent_kmh": 10,
+   "humidite_pct": 70,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-09T11:09:22.307Z"
  }
 }
