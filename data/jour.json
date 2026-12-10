@@ -1,144 +1,4 @@
 {
- "TOKYO+2026-10-10": {
-  "id": "jawlensky-variation-arbres",
-  "artiste": "Alexej von Jawlensky",
-  "categorie": "abstrait",
-  "echo": "Par cette douceur, ces pastels de Jawlensky sont exactement le temps qu'il fait.",
-  "meteo": {
-   "temp": 21,
-   "temp_ressentie": 22,
-   "temp_max": 24,
-   "temp_min": 15,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 0,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-09T19:30:15.297Z"
- },
- "GENÈVE+2026-10-10": {
-  "id": "bosch-la-mort-de-l-avare",
-  "artiste": "Jérôme Bosch",
-  "categorie": "figuratif",
-  "echo": "Un jour de pluie, ce sermon en image se lit comme un conte.",
-  "meteo": {
-   "temp": 15,
-   "temp_ressentie": 14,
-   "temp_max": 17,
-   "temp_min": 13,
-   "precip_mm": 2,
-   "neige_cm": 0,
-   "nuages_pct": 90,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 80,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-09T23:59:41.704Z"
- },
- "PARIS+2026-10-10": {
-  "id": "holzel-composition-abstraite-paysage",
-  "artiste": "Adolf Hölzel",
-  "categorie": "abstrait",
-  "echo": "Un ciel qui change, un vitrail qui bouge.",
-  "meteo": {
-   "temp": 15,
-   "temp_ressentie": 13,
-   "temp_max": 17,
-   "temp_min": 12,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 50,
-   "vent_kmh": 10,
-   "humidite_pct": 70,
-   "code_wmo": 2,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-09T23:59:41.704Z"
- },
- "LONDRES+2026-10-10": {
-  "id": "moholy-nagy-a-ii",
-  "artiste": "László Moholy-Nagy",
-  "categorie": "abstrait",
-  "echo": "Par ce temps clair, ces faisceaux de lumière traversent l'air.",
-  "meteo": {
-   "temp": 13,
-   "temp_ressentie": 9,
-   "temp_max": 15,
-   "temp_min": 11,
-   "precip_mm": 0.5,
-   "neige_cm": 0,
-   "nuages_pct": 40,
-   "vent_kmh": 15,
-   "humidite_pct": 60,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-09T23:59:41.704Z"
- },
- "ROME+2026-10-10": {
-  "id": "dove-nature-symbolisee-2",
-  "artiste": "Arthur Dove",
-  "categorie": "abstrait",
-  "echo": "Sous ce ciel voilé, ces verts et ces bruns sont de saison.",
-  "meteo": {
-   "temp": 19,
-   "temp_ressentie": 20,
-   "temp_max": 21,
-   "temp_min": 16,
-   "precip_mm": 1,
-   "neige_cm": 0,
-   "nuages_pct": 100,
-   "vent_kmh": 5,
-   "humidite_pct": 80,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-09T23:59:41.704Z"
- },
- "AMSTERDAM+2026-10-10": {
-  "id": "hokusai-grande-vague-mia",
-  "artiste": "Katsushika Hokusai",
-  "categorie": "figuratif",
-  "echo": "Sous la pluie, ce bleu profond et ces embruns paraissent presque à portée de main.",
-  "meteo": {
-   "temp": 13,
-   "temp_ressentie": 10,
-   "temp_max": 15,
-   "temp_min": 11,
-   "precip_mm": 9.5,
-   "neige_cm": 0,
-   "nuages_pct": 50,
-   "vent_kmh": 20,
-   "humidite_pct": 70,
-   "code_wmo": 63,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-09T23:59:41.704Z"
- },
- "NEW YORK+2026-10-10": {
-  "id": "cezanne-nature-morte-aux-pommes-getty",
-  "artiste": "Paul Cézanne",
-  "categorie": "figuratif",
-  "echo": "Sous ce ciel gris, la lumière calme de Cézanne sur les fruits.",
-  "meteo": {
-   "temp": 16,
-   "temp_ressentie": 15,
-   "temp_max": 22,
-   "temp_min": 10,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 90,
-   "vent_kmh": 10,
-   "humidite_pct": 60,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-10T05:43:46.388Z"
- },
  "TOKYO+2026-10-11": {
   "id": "kandinsky-paysage-deux-peupliers",
   "artiste": "Vassily Kandinsky",
@@ -8518,5 +8378,125 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-09T11:09:22.307Z"
+ },
+ "GENÈVE+2026-12-10": {
+  "id": "sisley-inondation-port-marly-1872",
+  "artiste": "Alfred Sisley",
+  "categorie": "figuratif",
+  "echo": "Après les pluies d'aujourd'hui, on pense à cette eau montée tranquillement jusqu'aux portes.",
+  "meteo": {
+   "temp": 7,
+   "temp_ressentie": 5,
+   "temp_max": 10,
+   "temp_min": 4,
+   "precip_mm": 8.5,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 10,
+   "humidite_pct": 80,
+   "code_wmo": 63,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-10T02:54:28.143Z"
+ },
+ "PARIS+2026-12-10": {
+  "id": "lautrec-au-moulin-rouge",
+  "artiste": "Henri de Toulouse-Lautrec",
+  "categorie": "figuratif",
+  "echo": "Par cette pluie, l'intérieur bruyant et chaud d'un café a quelque chose d'attirant.",
+  "meteo": {
+   "temp": 12,
+   "temp_ressentie": 9,
+   "temp_max": 13,
+   "temp_min": 11,
+   "precip_mm": 2.5,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 15,
+   "humidite_pct": 80,
+   "code_wmo": 80,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-10T02:54:28.143Z"
+ },
+ "LONDRES+2026-12-10": {
+  "id": "bosch-la-mort-de-l-avare",
+  "artiste": "Jérôme Bosch",
+  "categorie": "figuratif",
+  "echo": "Le ciel couvert de Londres donne aujourd'hui à cette œuvre une tonalité plus feutrée.",
+  "meteo": {
+   "temp": 12,
+   "temp_ressentie": 9,
+   "temp_max": 12,
+   "temp_min": 9,
+   "precip_mm": 1,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 20,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-10T02:54:28.143Z"
+ },
+ "ROME+2026-12-10": {
+  "id": "kliun-suprematisme-1915",
+  "artiste": "Ivan Kliun",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, ce suprématisme discret est de saison.",
+  "meteo": {
+   "temp": 8,
+   "temp_ressentie": 6,
+   "temp_max": 13,
+   "temp_min": 2,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 30,
+   "vent_kmh": 5,
+   "humidite_pct": 80,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-10T02:54:28.143Z"
+ },
+ "TOKYO+2026-12-10": {
+  "id": "beraud-boulevard-poissonniere-sous-la-pluie",
+  "artiste": "Jean Béraud",
+  "categorie": "figuratif",
+  "echo": "Sous cette pluie, le boulevard de Béraud est exactement le vôtre.",
+  "meteo": {
+   "temp": 7,
+   "temp_ressentie": 5,
+   "temp_max": 8,
+   "temp_min": 6,
+   "precip_mm": 14,
+   "neige_cm": 0,
+   "nuages_pct": 80,
+   "vent_kmh": 5,
+   "humidite_pct": 90,
+   "code_wmo": 63,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-10T02:54:28.143Z"
+ },
+ "AMSTERDAM+2026-12-10": {
+  "id": "durer-melencolia",
+  "artiste": "Albrecht Dürer",
+  "categorie": "figuratif",
+  "echo": "Un jour de pluie, on s'assied comme lui, le menton dans la main.",
+  "meteo": {
+   "temp": 10,
+   "temp_ressentie": 6,
+   "temp_max": 12,
+   "temp_min": 7,
+   "precip_mm": 11,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 30,
+   "humidite_pct": 90,
+   "code_wmo": 63,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-10T02:54:28.143Z"
  }
 }
