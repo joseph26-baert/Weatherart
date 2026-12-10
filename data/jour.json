@@ -8498,5 +8498,45 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-10T02:54:28.143Z"
+ },
+ "TOKYO+2026-12-11": {
+  "id": "marc-le-taureau",
+  "artiste": "Franz Marc",
+  "categorie": "abstrait",
+  "echo": "Une journée calme et lourde, comme cette bête au repos.",
+  "meteo": {
+   "temp": 10,
+   "temp_ressentie": 9,
+   "temp_max": 13,
+   "temp_min": 5,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 50,
+   "vent_kmh": 5,
+   "humidite_pct": 80,
+   "code_wmo": 1,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-10T17:58:28.164Z"
+ },
+ "NEW YORK+2026-12-10": {
+  "id": "moholy-nagy-composition-a-xx",
+  "artiste": "László Moholy-Nagy",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, ce constructivisme calme convient.",
+  "meteo": {
+   "temp": 7,
+   "temp_ressentie": 4,
+   "temp_max": 10,
+   "temp_min": 2,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 50,
+   "vent_kmh": 10,
+   "humidite_pct": 80,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-10T17:58:28.164Z"
  }
 }
