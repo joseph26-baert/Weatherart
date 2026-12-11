@@ -1,144 +1,4 @@
 {
- "TOKYO+2026-10-11": {
-  "id": "kandinsky-paysage-deux-peupliers",
-  "artiste": "Vassily Kandinsky",
-  "categorie": "abstrait",
-  "echo": "Sous ce soleil, les jaunes et les rouges de Kandinsky chantent.",
-  "meteo": {
-   "temp": 22,
-   "temp_ressentie": 23,
-   "temp_max": 26,
-   "temp_min": 15,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 0,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-10T17:48:32.010Z"
- },
- "GENÈVE+2026-10-11": {
-  "id": "jawlensky-variation-arbres",
-  "artiste": "Alexej von Jawlensky",
-  "categorie": "abstrait",
-  "echo": "Sous ce ciel voilé, ces couleurs tendres paraissent naturelles.",
-  "meteo": {
-   "temp": 13,
-   "temp_ressentie": 12,
-   "temp_max": 17,
-   "temp_min": 9,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 100,
-   "vent_kmh": 0,
-   "humidite_pct": 60,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-11T00:56:19.916Z"
- },
- "PARIS+2026-10-11": {
-  "id": "klee-haus-der-firma-z",
-  "artiste": "Paul Klee",
-  "categorie": "abstrait",
-  "echo": "Sous ce ciel gris, cette petite maison de papier a l'air d'attendre le soleil.",
-  "meteo": {
-   "temp": 14,
-   "temp_ressentie": 13,
-   "temp_max": 17,
-   "temp_min": 11,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 90,
-   "vent_kmh": 10,
-   "humidite_pct": 70,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-11T00:56:19.916Z"
- },
- "LONDRES+2026-10-11": {
-  "id": "hammershoi-soleil-sur-le-plancher",
-  "artiste": "Vilhelm Hammershøi",
-  "categorie": "figuratif",
-  "echo": "Une journée calme : ce tableau en est la définition.",
-  "meteo": {
-   "temp": 13,
-   "temp_ressentie": 11,
-   "temp_max": 15,
-   "temp_min": 10,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 70,
-   "vent_kmh": 5,
-   "humidite_pct": 60,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-11T00:56:19.916Z"
- },
- "ROME+2026-10-11": {
-  "id": "vangogh-oliviers-mia",
-  "artiste": "Vincent van Gogh",
-  "categorie": "figuratif",
-  "echo": "Sous ce soleil, ces troncs tordus ondulent dans la chaleur.",
-  "meteo": {
-   "temp": 20,
-   "temp_ressentie": 21,
-   "temp_max": 25,
-   "temp_min": 15,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 50,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 1,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-11T00:56:19.916Z"
- },
- "AMSTERDAM+2026-10-11": {
-  "id": "hiroshige-averse-ohashi",
-  "artiste": "Utagawa Hiroshige",
-  "categorie": "figuratif",
-  "echo": "L'averse qui tombe aujourd'hui sur la ville a exactement ce rythme pressé.",
-  "meteo": {
-   "temp": 13,
-   "temp_ressentie": 10,
-   "temp_max": 14,
-   "temp_min": 11,
-   "precip_mm": 12,
-   "neige_cm": 0,
-   "nuages_pct": 80,
-   "vent_kmh": 20,
-   "humidite_pct": 70,
-   "code_wmo": 63,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-11T00:56:19.916Z"
- },
- "NEW YORK+2026-10-11": {
-  "id": "klee-magie-des-poissons",
-  "artiste": "Paul Klee",
-  "categorie": "abstrait",
-  "echo": "Sous cette pluie, on est un peu dans cet aquarium enchanté.",
-  "meteo": {
-   "temp": 16,
-   "temp_ressentie": 15,
-   "temp_max": 18,
-   "temp_min": 13,
-   "precip_mm": 16.5,
-   "neige_cm": 0,
-   "nuages_pct": 100,
-   "vent_kmh": 20,
-   "humidite_pct": 90,
-   "code_wmo": 63,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-11T07:06:31.693Z"
- },
  "TOKYO+2026-10-12": {
   "id": "af-klint-retable-1",
   "artiste": "Hilma af Klint",
@@ -8538,5 +8398,125 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-10T17:58:28.164Z"
+ },
+ "GENÈVE+2026-12-11": {
+  "id": "malevitch-carre-noir",
+  "artiste": "Kazimir Malevitch",
+  "categorie": "abstrait",
+  "echo": "Aujourd'hui, sous la pluie de Genève, ce tableau prend une lumière différente.",
+  "meteo": {
+   "temp": 7,
+   "temp_ressentie": 6,
+   "temp_max": 9,
+   "temp_min": 5,
+   "precip_mm": 1,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 5,
+   "humidite_pct": 80,
+   "code_wmo": 80,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-11T09:08:19.399Z"
+ },
+ "PARIS+2026-12-11": {
+  "id": "lundstrom-composition-2",
+  "artiste": "Vilhelm Lundstrøm",
+  "categorie": "abstrait",
+  "echo": "Aujourd'hui, sous la pluie de Paris, ce tableau prend une lumière différente.",
+  "meteo": {
+   "temp": 9,
+   "temp_ressentie": 6,
+   "temp_max": 11,
+   "temp_min": 4,
+   "precip_mm": 0.5,
+   "neige_cm": 0,
+   "nuages_pct": 80,
+   "vent_kmh": 5,
+   "humidite_pct": 80,
+   "code_wmo": 80,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-11T09:08:19.399Z"
+ },
+ "LONDRES+2026-12-11": {
+  "id": "kandinsky-petits-mondes-xii",
+  "artiste": "Vassily Kandinsky",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, la netteté de la pointe sèche est de saison.",
+  "meteo": {
+   "temp": 6,
+   "temp_ressentie": 3,
+   "temp_max": 10,
+   "temp_min": 3,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 30,
+   "vent_kmh": 10,
+   "humidite_pct": 70,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-11T09:08:19.399Z"
+ },
+ "ROME+2026-12-11": {
+  "id": "caillebotte-rue-de-paris-temps-de-pluie",
+  "artiste": "Gustave Caillebotte",
+  "categorie": "figuratif",
+  "echo": "Sous ce ciel gris uniforme, la lumière est exactement celle du tableau.",
+  "meteo": {
+   "temp": 12,
+   "temp_ressentie": 11,
+   "temp_max": 15,
+   "temp_min": 6,
+   "precip_mm": 4.5,
+   "neige_cm": 0,
+   "nuages_pct": 50,
+   "vent_kmh": 10,
+   "humidite_pct": 80,
+   "code_wmo": 2,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-11T09:08:19.399Z"
+ },
+ "NEW YORK+2026-12-11": {
+  "id": "durer-melencolia",
+  "artiste": "Albrecht Dürer",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, la mélancolie a bonne presse depuis Dürer.",
+  "meteo": {
+   "temp": 7,
+   "temp_ressentie": 3,
+   "temp_max": 10,
+   "temp_min": 3,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 10,
+   "humidite_pct": 70,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-11T09:08:19.399Z"
+ },
+ "AMSTERDAM+2026-12-11": {
+  "id": "pissarro-boulevard-montmartre-hiver",
+  "artiste": "Camille Pissarro",
+  "categorie": "figuratif",
+  "echo": "Ce matin gris et froid a la même lumière voilée que celle du boulevard de Pissarro.",
+  "meteo": {
+   "temp": 8,
+   "temp_ressentie": 3,
+   "temp_max": 9,
+   "temp_min": 7,
+   "precip_mm": 2,
+   "neige_cm": 0,
+   "nuages_pct": 60,
+   "vent_kmh": 20,
+   "humidite_pct": 70,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-11T09:08:19.399Z"
  }
 }
