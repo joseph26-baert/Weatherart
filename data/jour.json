@@ -8498,5 +8498,45 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-12T03:16:35.366Z"
+ },
+ "TOKYO+2026-12-13": {
+  "id": "hammershoi-soleil-sur-le-plancher",
+  "artiste": "Vilhelm Hammershøi",
+  "categorie": "figuratif",
+  "echo": "Une journée calme : ce tableau en est la définition.",
+  "meteo": {
+   "temp": 8,
+   "temp_ressentie": 6,
+   "temp_max": 10,
+   "temp_min": 5,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 60,
+   "vent_kmh": 5,
+   "humidite_pct": 70,
+   "code_wmo": 2,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-12T19:30:01.661Z"
+ },
+ "NEW YORK+2026-12-12": {
+  "id": "kandinsky-cercles-dans-un-cercle",
+  "artiste": "Vassily Kandinsky",
+  "categorie": "abstrait",
+  "echo": "Sous ce soleil, les faisceaux du tableau traversent les cercles comme des rayons.",
+  "meteo": {
+   "temp": 6,
+   "temp_ressentie": 2,
+   "temp_max": 10,
+   "temp_min": 3,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 10,
+   "vent_kmh": 15,
+   "humidite_pct": 50,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-12T19:30:01.661Z"
  }
 }
