@@ -1,144 +1,4 @@
 {
- "TOKYO+2026-10-12": {
-  "id": "af-klint-retable-1",
-  "artiste": "Hilma af Klint",
-  "categorie": "abstrait",
-  "echo": "Sous ce soleil, le disque d'or de Hilma af Klint brille au sommet.",
-  "meteo": {
-   "temp": 21,
-   "temp_ressentie": 22,
-   "temp_max": 25,
-   "temp_min": 16,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 10,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-11T18:49:05.520Z"
- },
- "GENÈVE+2026-10-12": {
-  "id": "hiroshige-jardin-de-pruniers-kamata",
-  "artiste": "Utagawa Hiroshige",
-  "categorie": "figuratif",
-  "echo": "Sous ce soleil pâle, ces fleurs roses ont l'air de trembler.",
-  "meteo": {
-   "temp": 13,
-   "temp_ressentie": 12,
-   "temp_max": 18,
-   "temp_min": 7,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 10,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-11T22:49:32.223Z"
- },
- "PARIS+2026-10-12": {
-  "id": "guo-xi-vieux-arbres-lointain-plat",
-  "artiste": "Guo Xi",
-  "categorie": "figuratif",
-  "echo": "Une journée calme, lointaine, à la manière des Song.",
-  "meteo": {
-   "temp": 14,
-   "temp_ressentie": 12,
-   "temp_max": 17,
-   "temp_min": 9,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 70,
-   "vent_kmh": 10,
-   "humidite_pct": 70,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-11T22:49:32.223Z"
- },
- "ROME+2026-10-12": {
-  "id": "degas-chez-la-modiste",
-  "artiste": "Edgar Degas",
-  "categorie": "figuratif",
-  "echo": "Sous ce ciel gris, la lumière douce de la vitrine paraît familière.",
-  "meteo": {
-   "temp": 21,
-   "temp_ressentie": 21,
-   "temp_max": 24,
-   "temp_min": 17,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 50,
-   "vent_kmh": 10,
-   "humidite_pct": 70,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-11T22:49:32.223Z"
- },
- "AMSTERDAM+2026-10-12": {
-  "id": "holzel-composition-abstraite-paysage",
-  "artiste": "Adolf Hölzel",
-  "categorie": "abstrait",
-  "echo": "Sous ce soleil, ces éclats de couleur brillent comme un vitrail.",
-  "meteo": {
-   "temp": 13,
-   "temp_ressentie": 10,
-   "temp_max": 16,
-   "temp_min": 8,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 50,
-   "vent_kmh": 10,
-   "humidite_pct": 60,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-11T22:49:32.223Z"
- },
- "LONDRES+2026-10-12": {
-  "id": "schwitters-das-undbild",
-  "artiste": "Kurt Schwitters",
-  "categorie": "abstrait",
-  "echo": "Sous cette pluie, on pense aux papiers mouillés que Schwitters ramassait.",
-  "meteo": {
-   "temp": 16,
-   "temp_ressentie": 15,
-   "temp_max": 17,
-   "temp_min": 14,
-   "precip_mm": 2,
-   "neige_cm": 0,
-   "nuages_pct": 100,
-   "vent_kmh": 10,
-   "humidite_pct": 90,
-   "code_wmo": 61,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-12T02:18:40.621Z"
- },
- "NEW YORK+2026-10-12": {
-  "id": "taeuber-arp-composition-verticale-horizontale",
-  "artiste": "Sophie Taeuber-Arp",
-  "categorie": "abstrait",
-  "echo": "Par cette douceur, ce tissu de couleurs est chaud sans être lourd.",
-  "meteo": {
-   "temp": 17,
-   "temp_ressentie": 17,
-   "temp_max": 20,
-   "temp_min": 12,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 60,
-   "vent_kmh": 10,
-   "humidite_pct": 90,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-12T10:39:15.386Z"
- },
  "TOKYO+2026-10-13": {
   "id": "sisley-eglise-de-moret-le-soir",
   "artiste": "Alfred Sisley",
@@ -8518,5 +8378,125 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-11T09:08:19.399Z"
+ },
+ "GENÈVE+2026-12-12": {
+  "id": "vermeer-jeune-femme-a-l-aiguiere",
+  "artiste": "Johannes Vermeer",
+  "categorie": "figuratif",
+  "echo": "Ce matin clair a la même lumière que celle qui entre par la fenêtre de Vermeer.",
+  "meteo": {
+   "temp": 4,
+   "temp_ressentie": 1,
+   "temp_max": 6,
+   "temp_min": 0,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 10,
+   "vent_kmh": 0,
+   "humidite_pct": 80,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-12T03:16:35.366Z"
+ },
+ "PARIS+2026-12-12": {
+  "id": "lissitzky-proun-19d",
+  "artiste": "El Lissitzky",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, ce gris et ce métal sont de saison.",
+  "meteo": {
+   "temp": 4,
+   "temp_ressentie": 2,
+   "temp_max": 9,
+   "temp_min": 1,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 60,
+   "vent_kmh": 5,
+   "humidite_pct": 90,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-12T03:16:35.366Z"
+ },
+ "LONDRES+2026-12-12": {
+  "id": "malevitch-croix-noire",
+  "artiste": "Kazimir Malevitch",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, la Croix noire ne demande rien.",
+  "meteo": {
+   "temp": 6,
+   "temp_ressentie": 4,
+   "temp_max": 11,
+   "temp_min": 1,
+   "precip_mm": 0.5,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 5,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-12T03:16:35.366Z"
+ },
+ "ROME+2026-12-12": {
+  "id": "malevitch-carre-noir-et-carre-rouge",
+  "artiste": "Kazimir Malevitch",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, ce rouge minuscule réchauffe le noir.",
+  "meteo": {
+   "temp": 9,
+   "temp_ressentie": 6,
+   "temp_max": 14,
+   "temp_min": 2,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 10,
+   "vent_kmh": 5,
+   "humidite_pct": 60,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-12T03:16:35.366Z"
+ },
+ "TOKYO+2026-12-12": {
+  "id": "klee-en-rythme",
+  "artiste": "Paul Klee",
+  "categorie": "abstrait",
+  "echo": "Une journée calme, régulière, avec une petite surprise : c'est ce tableau.",
+  "meteo": {
+   "temp": 11,
+   "temp_ressentie": 11,
+   "temp_max": 14,
+   "temp_min": 7,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 50,
+   "vent_kmh": 5,
+   "humidite_pct": 80,
+   "code_wmo": 1,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-12T03:16:35.366Z"
+ },
+ "AMSTERDAM+2026-12-12": {
+  "id": "freundlich-composition-1937",
+  "artiste": "Otto Freundlich",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, ces formes de pierre paraissent encore plus graves.",
+  "meteo": {
+   "temp": 7,
+   "temp_ressentie": 3,
+   "temp_max": 8,
+   "temp_min": 5,
+   "precip_mm": 1,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 15,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-12T03:16:35.366Z"
  }
 }
