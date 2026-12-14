@@ -1,144 +1,4 @@
 {
- "TOKYO+2026-10-14": {
-  "id": "pissarro-pont-royal-pavillon-de-flore",
-  "artiste": "Camille Pissarro",
-  "categorie": "figuratif",
-  "echo": "Ce temps humide et calme, c'est la Seine de Pissarro.",
-  "meteo": {
-   "temp": 21,
-   "temp_ressentie": 23,
-   "temp_max": 24,
-   "temp_min": 18,
-   "precip_mm": 2.5,
-   "neige_cm": 0,
-   "nuages_pct": 60,
-   "vent_kmh": 5,
-   "humidite_pct": 90,
-   "code_wmo": 53,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-13T18:11:40.744Z"
- },
- "GENÈVE+2026-10-14": {
-  "id": "torres-garcia-composition-universelle",
-  "artiste": "Joaquín Torres-García",
-  "categorie": "abstrait",
-  "echo": "Par cette douceur, on prend le temps de déchiffrer chaque case.",
-  "meteo": {
-   "temp": 17,
-   "temp_ressentie": 18,
-   "temp_max": 22,
-   "temp_min": 11,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 30,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-13T23:15:26.629Z"
- },
- "PARIS+2026-10-14": {
-  "id": "turner-rome-moderne",
-  "artiste": "Joseph Mallord William Turner",
-  "categorie": "figuratif",
-  "echo": "Par cette douceur dorée, Rome fond dans la lumière.",
-  "meteo": {
-   "temp": 16,
-   "temp_ressentie": 16,
-   "temp_max": 21,
-   "temp_min": 12,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 50,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 1,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-13T23:15:26.629Z"
- },
- "LONDRES+2026-10-14": {
-  "id": "vangogh-oliviers-mia",
-  "artiste": "Vincent van Gogh",
-  "categorie": "figuratif",
-  "echo": "Sous ce soleil, ces troncs tordus ondulent dans la chaleur.",
-  "meteo": {
-   "temp": 16,
-   "temp_ressentie": 14,
-   "temp_max": 19,
-   "temp_min": 11,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 50,
-   "vent_kmh": 10,
-   "humidite_pct": 70,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-13T23:15:26.629Z"
- },
- "ROME+2026-10-14": {
-  "id": "vermeer-la-ruelle",
-  "artiste": "Johannes Vermeer",
-  "categorie": "figuratif",
-  "echo": "Une journée calme dans une rue tranquille : c'est ce tableau.",
-  "meteo": {
-   "temp": 19,
-   "temp_ressentie": 18,
-   "temp_max": 26,
-   "temp_min": 11,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 30,
-   "vent_kmh": 5,
-   "humidite_pct": 50,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-13T23:15:26.629Z"
- },
- "AMSTERDAM+2026-10-14": {
-  "id": "klee-haus-der-firma-z",
-  "artiste": "Paul Klee",
-  "categorie": "abstrait",
-  "echo": "Sous ce ciel gris, cette petite maison de papier a l'air d'attendre le soleil.",
-  "meteo": {
-   "temp": 16,
-   "temp_ressentie": 14,
-   "temp_max": 18,
-   "temp_min": 12,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 80,
-   "vent_kmh": 10,
-   "humidite_pct": 60,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-13T23:15:26.629Z"
- },
- "NEW YORK+2026-10-14": {
-  "id": "dove-nature-symbolisee-2",
-  "artiste": "Arthur Dove",
-  "categorie": "abstrait",
-  "echo": "Sous ce ciel voilé, ces verts et ces bruns sont de saison.",
-  "meteo": {
-   "temp": 23,
-   "temp_ressentie": 23,
-   "temp_max": 26,
-   "temp_min": 16,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 60,
-   "vent_kmh": 15,
-   "humidite_pct": 70,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-14T04:45:52.615Z"
- },
  "TOKYO+2026-10-15": {
   "id": "klee-insula-dulcamara",
   "artiste": "Paul Klee",
@@ -8518,5 +8378,125 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-13T08:30:31.212Z"
+ },
+ "GENÈVE+2026-12-14": {
+  "id": "taeuber-arp-composition-verticale-horizontale",
+  "artiste": "Sophie Taeuber-Arp",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, on se couvrirait volontiers de cette composition.",
+  "meteo": {
+   "temp": 6,
+   "temp_ressentie": 4,
+   "temp_max": 10,
+   "temp_min": 2,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 70,
+   "vent_kmh": 0,
+   "humidite_pct": 90,
+   "code_wmo": 2,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-14T00:46:30.932Z"
+ },
+ "PARIS+2026-12-14": {
+  "id": "malevitch-croix-noire",
+  "artiste": "Kazimir Malevitch",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, la Croix noire ne demande rien.",
+  "meteo": {
+   "temp": 10,
+   "temp_ressentie": 8,
+   "temp_max": 11,
+   "temp_min": 8,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 80,
+   "vent_kmh": 10,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-14T00:46:30.932Z"
+ },
+ "LONDRES+2026-12-14": {
+  "id": "sargent-madame-x",
+  "artiste": "John Singer Sargent",
+  "categorie": "figuratif",
+  "echo": "Sous ce ciel gris, ce portrait en noir et blanc se suffit à lui-même.",
+  "meteo": {
+   "temp": 11,
+   "temp_ressentie": 9,
+   "temp_max": 13,
+   "temp_min": 8,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 15,
+   "humidite_pct": 90,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-14T00:46:30.932Z"
+ },
+ "ROME+2026-12-14": {
+  "id": "mondrian-etude-pour-composition",
+  "artiste": "Piet Mondrian",
+  "categorie": "abstrait",
+  "echo": "Une journée calme, sans surprise : Mondrian cherche exactement cet équilibre.",
+  "meteo": {
+   "temp": 11,
+   "temp_ressentie": 9,
+   "temp_max": 14,
+   "temp_min": 5,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 10,
+   "vent_kmh": 5,
+   "humidite_pct": 80,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-14T00:46:30.932Z"
+ },
+ "TOKYO+2026-12-14": {
+  "id": "grimshaw-chemin-la-nuit",
+  "artiste": "John Atkinson Grimshaw",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, ce chemin humide sous la lune.",
+  "meteo": {
+   "temp": 7,
+   "temp_ressentie": 5,
+   "temp_max": 8,
+   "temp_min": 6,
+   "precip_mm": 9,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 5,
+   "humidite_pct": 90,
+   "code_wmo": 63,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-14T00:46:30.932Z"
+ },
+ "AMSTERDAM+2026-12-14": {
+  "id": "monet-gare-saint-lazare-train-de-normandie",
+  "artiste": "Claude Monet",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, la vapeur des trains de Monet.",
+  "meteo": {
+   "temp": 10,
+   "temp_ressentie": 7,
+   "temp_max": 11,
+   "temp_min": 9,
+   "precip_mm": 2.5,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 20,
+   "humidite_pct": 90,
+   "code_wmo": 53,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-14T00:46:30.932Z"
  }
 }
