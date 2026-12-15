@@ -1,144 +1,4 @@
 {
- "TOKYO+2026-10-15": {
-  "id": "klee-insula-dulcamara",
-  "artiste": "Paul Klee",
-  "categorie": "abstrait",
-  "echo": "Par cette douceur, on aborde l'île douce-amère de Klee.",
-  "meteo": {
-   "temp": 20,
-   "temp_ressentie": 20,
-   "temp_max": 22,
-   "temp_min": 16,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 30,
-   "vent_kmh": 5,
-   "humidite_pct": 60,
-   "code_wmo": 1,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-14T15:07:10.983Z"
- },
- "GENÈVE+2026-10-15": {
-  "id": "ancher-mere-dans-la-piece-rouge",
-  "artiste": "Anna Ancher",
-  "categorie": "figuratif",
-  "echo": "Ce soleil qui entre par la fenêtre dessine chez vous les mêmes colonnes de lumière.",
-  "meteo": {
-   "temp": 16,
-   "temp_ressentie": 16,
-   "temp_max": 22,
-   "temp_min": 8,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 50,
-   "vent_kmh": 0,
-   "humidite_pct": 80,
-   "code_wmo": 1,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-14T23:09:54.287Z"
- },
- "PARIS+2026-10-15": {
-  "id": "vermeer-la-ruelle",
-  "artiste": "Johannes Vermeer",
-  "categorie": "figuratif",
-  "echo": "Par cette douceur, on s'assiérait sur le seuil comme cette femme qui coud.",
-  "meteo": {
-   "temp": 17,
-   "temp_ressentie": 16,
-   "temp_max": 23,
-   "temp_min": 11,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 50,
-   "vent_kmh": 5,
-   "humidite_pct": 80,
-   "code_wmo": 1,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-14T23:09:54.287Z"
- },
- "LONDRES+2026-10-15": {
-  "id": "torres-garcia-composition-universelle",
-  "artiste": "Joaquín Torres-García",
-  "categorie": "abstrait",
-  "echo": "Par cette douceur, on prend le temps de déchiffrer chaque case.",
-  "meteo": {
-   "temp": 18,
-   "temp_ressentie": 17,
-   "temp_max": 21,
-   "temp_min": 15,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 70,
-   "vent_kmh": 15,
-   "humidite_pct": 80,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-14T23:09:54.287Z"
- },
- "ROME+2026-10-15": {
-  "id": "monet-meule-soleil-dans-la-brume",
-  "artiste": "Claude Monet",
-  "categorie": "figuratif",
-  "echo": "Sous ce soleil qui perce, la brume de Monet s'en va.",
-  "meteo": {
-   "temp": 20,
-   "temp_ressentie": 20,
-   "temp_max": 26,
-   "temp_min": 12,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 0,
-   "vent_kmh": 5,
-   "humidite_pct": 60,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-14T23:09:54.287Z"
- },
- "AMSTERDAM+2026-10-15": {
-  "id": "sargent-madame-x",
-  "artiste": "John Singer Sargent",
-  "categorie": "figuratif",
-  "echo": "Sous ce ciel gris, ce portrait en noir et blanc se suffit à lui-même.",
-  "meteo": {
-   "temp": 16,
-   "temp_ressentie": 15,
-   "temp_max": 20,
-   "temp_min": 12,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 100,
-   "vent_kmh": 15,
-   "humidite_pct": 80,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-14T23:09:54.287Z"
- },
- "NEW YORK+2026-10-15": {
-  "id": "millet-meules-automne",
-  "artiste": "Jean-François Millet",
-  "categorie": "figuratif",
-  "echo": "Sous ce ciel traversé de nuages, la campagne prend ces mêmes tons de paille et de gris.",
-  "meteo": {
-   "temp": 15,
-   "temp_ressentie": 14,
-   "temp_max": 19,
-   "temp_min": 12,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 50,
-   "vent_kmh": 10,
-   "humidite_pct": 60,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-15T04:28:44.362Z"
- },
  "TOKYO+2026-10-16": {
   "id": "monet-meule-soleil-dans-la-brume",
   "artiste": "Claude Monet",
@@ -8538,5 +8398,125 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-14T15:32:36.000Z"
+ },
+ "GENÈVE+2026-12-15": {
+  "id": "ancher-mere-dans-la-piece-rouge",
+  "artiste": "Anna Ancher",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, la pièce rouge d'Anna Ancher est un refuge idéal.",
+  "meteo": {
+   "temp": 6,
+   "temp_ressentie": 4,
+   "temp_max": 10,
+   "temp_min": 3,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 10,
+   "vent_kmh": 0,
+   "humidite_pct": 90,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-15T12:36:10.195Z"
+ },
+ "PARIS+2026-12-15": {
+  "id": "klee-en-rythme",
+  "artiste": "Paul Klee",
+  "categorie": "abstrait",
+  "echo": "Sous ce ciel gris, ce rythme de gris et de blancs semble battre la mesure.",
+  "meteo": {
+   "temp": 11,
+   "temp_ressentie": 10,
+   "temp_max": 13,
+   "temp_min": 10,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 10,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-15T12:36:10.195Z"
+ },
+ "LONDRES+2026-12-15": {
+  "id": "guo-xi-vieux-arbres-lointain-plat",
+  "artiste": "Guo Xi",
+  "categorie": "figuratif",
+  "echo": "Le ciel couvert de Londres donne aujourd'hui à cette œuvre une tonalité plus feutrée.",
+  "meteo": {
+   "temp": 13,
+   "temp_ressentie": 11,
+   "temp_max": 14,
+   "temp_min": 12,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 15,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-15T12:36:10.195Z"
+ },
+ "ROME+2026-12-15": {
+  "id": "bosch-adoration-des-mages",
+  "artiste": "Jérôme Bosch",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, cette étable ouverte sur l'hiver flamand paraît très réelle.",
+  "meteo": {
+   "temp": 8,
+   "temp_ressentie": 6,
+   "temp_max": 13,
+   "temp_min": 2,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 20,
+   "vent_kmh": 5,
+   "humidite_pct": 80,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-15T12:36:10.195Z"
+ },
+ "NEW YORK+2026-12-15": {
+  "id": "courbet-la-mer",
+  "artiste": "Gustave Courbet",
+  "categorie": "figuratif",
+  "echo": "Ce temps humide et bas est celui de Trouville chez Courbet.",
+  "meteo": {
+   "temp": 17,
+   "temp_ressentie": 17,
+   "temp_max": 18,
+   "temp_min": 13,
+   "precip_mm": 23,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 10,
+   "humidite_pct": 100,
+   "code_wmo": 65,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-15T12:36:10.195Z"
+ },
+ "AMSTERDAM+2026-12-15": {
+  "id": "lautrec-au-moulin-rouge",
+  "artiste": "Henri de Toulouse-Lautrec",
+  "categorie": "figuratif",
+  "echo": "Quand il fait froid dehors, ce refuge de nuit parisien fait envie.",
+  "meteo": {
+   "temp": 12,
+   "temp_ressentie": 8,
+   "temp_max": 12,
+   "temp_min": 11,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 20,
+   "humidite_pct": 90,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-15T12:36:10.195Z"
  }
 }
