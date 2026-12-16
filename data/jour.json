@@ -8518,5 +8518,25 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-16T06:29:12.086Z"
+ },
+ "TOKYO+2026-12-17": {
+  "id": "caillebotte-rue-de-paris-temps-de-pluie",
+  "artiste": "Gustave Caillebotte",
+  "categorie": "figuratif",
+  "echo": "La pluie d'aujourd'hui donne aux trottoirs de la ville ce même éclat de miroir.",
+  "meteo": {
+   "temp": 6,
+   "temp_ressentie": 4,
+   "temp_max": 7,
+   "temp_min": 5,
+   "precip_mm": 17.5,
+   "neige_cm": 0,
+   "nuages_pct": 70,
+   "vent_kmh": 5,
+   "humidite_pct": 90,
+   "code_wmo": 63,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-16T17:54:31.591Z"
  }
 }
