@@ -8538,5 +8538,85 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-16T17:54:31.591Z"
+ },
+ "GENÈVE+2026-12-17": {
+  "id": "af-klint-le-cygne-17",
+  "artiste": "Hilma af Klint",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, ce cygne devenu cercle garde sa douceur.",
+  "meteo": {
+   "temp": 6,
+   "temp_ressentie": 4,
+   "temp_max": 10,
+   "temp_min": 2,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 50,
+   "vent_kmh": 5,
+   "humidite_pct": 80,
+   "code_wmo": 1,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-16T23:58:17.852Z"
+ },
+ "PARIS+2026-12-17": {
+  "id": "freundlich-composition-1937",
+  "artiste": "Otto Freundlich",
+  "categorie": "abstrait",
+  "echo": "Un jour de pluie, on lit cette gravure comme une cathédrale sous l'averse.",
+  "meteo": {
+   "temp": 10,
+   "temp_ressentie": 8,
+   "temp_max": 11,
+   "temp_min": 9,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 10,
+   "humidite_pct": 90,
+   "code_wmo": 80,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-16T23:58:17.852Z"
+ },
+ "ROME+2026-12-17": {
+  "id": "guo-xi-vieux-arbres-lointain-plat",
+  "artiste": "Guo Xi",
+  "categorie": "figuratif",
+  "echo": "Une journée calme, lointaine, à la manière des Song.",
+  "meteo": {
+   "temp": 10,
+   "temp_ressentie": 9,
+   "temp_max": 14,
+   "temp_min": 6,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 5,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-16T23:58:17.852Z"
+ },
+ "AMSTERDAM+2026-12-17": {
+  "id": "schiele-autoportrait-1911",
+  "artiste": "Egon Schiele",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, la nudité nerveuse de ce dessin fait frissonner.",
+  "meteo": {
+   "temp": 8,
+   "temp_ressentie": 6,
+   "temp_max": 10,
+   "temp_min": 6,
+   "precip_mm": 1,
+   "neige_cm": 0,
+   "nuages_pct": 70,
+   "vent_kmh": 10,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-16T23:58:17.852Z"
  }
 }
