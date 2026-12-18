@@ -8498,5 +8498,25 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-18T02:10:26.277Z"
+ },
+ "NEW YORK+2026-12-18": {
+  "id": "baumeister-formes-geometriques-flottantes",
+  "artiste": "Willi Baumeister",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, la rigueur constructiviste est de saison.",
+  "meteo": {
+   "temp": 4,
+   "temp_ressentie": 0,
+   "temp_max": 6,
+   "temp_min": 0,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 40,
+   "vent_kmh": 10,
+   "humidite_pct": 80,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-18T09:27:01.847Z"
  }
 }
