@@ -8498,5 +8498,25 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-19T00:25:59.755Z"
+ },
+ "NEW YORK+2026-12-19": {
+  "id": "malevitch-carre-noir",
+  "artiste": "Kazimir Malevitch",
+  "categorie": "abstrait",
+  "echo": "Sous ce ciel plombé, le noir de Malevitch est de saison.",
+  "meteo": {
+   "temp": 2,
+   "temp_ressentie": -2,
+   "temp_max": 4,
+   "temp_min": 0,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 10,
+   "humidite_pct": 70,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-19T06:06:38.122Z"
  }
 }
