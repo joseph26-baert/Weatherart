@@ -8498,5 +8498,25 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-20T04:49:42.968Z"
+ },
+ "NEW YORK+2026-12-20": {
+  "id": "mondrian-composition-ii-rouge-bleu-jaune",
+  "artiste": "Piet Mondrian",
+  "categorie": "abstrait",
+  "echo": "Par ce froid sec, cette rigueur fait du bien.",
+  "meteo": {
+   "temp": 2,
+   "temp_ressentie": -2,
+   "temp_max": 6,
+   "temp_min": -2,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 20,
+   "vent_kmh": 15,
+   "humidite_pct": 60,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-20T10:44:47.636Z"
  }
 }
