@@ -8518,5 +8518,25 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-22T11:25:50.016Z"
+ },
+ "TOKYO+2026-12-23": {
+  "id": "mondrian-composition-no1-gris-rouge",
+  "artiste": "Piet Mondrian",
+  "categorie": "abstrait",
+  "echo": "Par ce froid clair, la rigueur de Mondrian réchauffe par sa seule touche de rouge.",
+  "meteo": {
+   "temp": 8,
+   "temp_ressentie": 6,
+   "temp_max": 12,
+   "temp_min": 2,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 30,
+   "vent_kmh": 5,
+   "humidite_pct": 60,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-22T19:13:31.211Z"
  }
 }
