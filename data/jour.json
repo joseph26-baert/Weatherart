@@ -8498,5 +8498,25 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-23T00:24:33.179Z"
+ },
+ "NEW YORK+2026-12-23": {
+  "id": "whistler-cremorne-gardens",
+  "artiste": "James McNeill Whistler",
+  "categorie": "figuratif",
+  "echo": "Sous ce ciel gris, ce nocturne feutré paraît presque naturel.",
+  "meteo": {
+   "temp": 11,
+   "temp_ressentie": 8,
+   "temp_max": 15,
+   "temp_min": 1,
+   "precip_mm": 0.5,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 20,
+   "humidite_pct": 90,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-23T07:09:49.394Z"
  }
 }
