@@ -1,144 +1,4 @@
 {
- "TOKYO+2026-10-24": {
-  "id": "courbet-la-mer",
-  "artiste": "Gustave Courbet",
-  "categorie": "figuratif",
-  "echo": "Ce temps humide et bas est celui de Trouville chez Courbet.",
-  "meteo": {
-   "temp": 15,
-   "temp_ressentie": 16,
-   "temp_max": 16,
-   "temp_min": 14,
-   "precip_mm": 9.5,
-   "neige_cm": 0,
-   "nuages_pct": 70,
-   "vent_kmh": 5,
-   "humidite_pct": 90,
-   "code_wmo": 61,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-23T19:07:56.021Z"
- },
- "GENÈVE+2026-10-24": {
-  "id": "lundstrom-composition-1",
-  "artiste": "Vilhelm Lundstrøm",
-  "categorie": "abstrait",
-  "echo": "Par cette pluie, ces planches récupérées semblent sorties d'un port du Nord.",
-  "meteo": {
-   "temp": 9,
-   "temp_ressentie": 6,
-   "temp_max": 10,
-   "temp_min": 8,
-   "precip_mm": 2.5,
-   "neige_cm": 0,
-   "nuages_pct": 100,
-   "vent_kmh": 10,
-   "humidite_pct": 70,
-   "code_wmo": 80,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-23T23:05:34.743Z"
- },
- "PARIS+2026-10-24": {
-  "id": "caillebotte-rue-de-paris-temps-de-pluie",
-  "artiste": "Gustave Caillebotte",
-  "categorie": "figuratif",
-  "echo": "La pluie d'aujourd'hui donne aux trottoirs de la ville ce même éclat de miroir.",
-  "meteo": {
-   "temp": 11,
-   "temp_ressentie": 8,
-   "temp_max": 13,
-   "temp_min": 9,
-   "precip_mm": 11,
-   "neige_cm": 0,
-   "nuages_pct": 100,
-   "vent_kmh": 15,
-   "humidite_pct": 80,
-   "code_wmo": 80,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-23T23:05:34.743Z"
- },
- "LONDRES+2026-10-24": {
-  "id": "hiroshige-averse-ohashi",
-  "artiste": "Utagawa Hiroshige",
-  "categorie": "figuratif",
-  "echo": "L'averse qui tombe aujourd'hui sur la ville a exactement ce rythme pressé.",
-  "meteo": {
-   "temp": 11,
-   "temp_ressentie": 8,
-   "temp_max": 16,
-   "temp_min": 8,
-   "precip_mm": 15,
-   "neige_cm": 0,
-   "nuages_pct": 100,
-   "vent_kmh": 20,
-   "humidite_pct": 90,
-   "code_wmo": 63,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-23T23:05:34.743Z"
- },
- "ROME+2026-10-24": {
-  "id": "jawlensky-variation-arbres",
-  "artiste": "Alexej von Jawlensky",
-  "categorie": "abstrait",
-  "echo": "Par cette douceur, ces pastels de Jawlensky sont exactement le temps qu'il fait.",
-  "meteo": {
-   "temp": 17,
-   "temp_ressentie": 17,
-   "temp_max": 20,
-   "temp_min": 13,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 60,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 2,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-23T23:05:34.743Z"
- },
- "AMSTERDAM+2026-10-24": {
-  "id": "homer-northeaster",
-  "artiste": "Winslow Homer",
-  "categorie": "figuratif",
-  "echo": "Sous cette pluie battante, on comprend pourquoi Homer a effacé les hommes du tableau.",
-  "meteo": {
-   "temp": 11,
-   "temp_ressentie": 6,
-   "temp_max": 13,
-   "temp_min": 10,
-   "precip_mm": 3.5,
-   "neige_cm": 0,
-   "nuages_pct": 90,
-   "vent_kmh": 30,
-   "humidite_pct": 70,
-   "code_wmo": 53,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-23T23:05:34.743Z"
- },
- "NEW YORK+2026-10-24": {
-  "id": "klee-en-rythme",
-  "artiste": "Paul Klee",
-  "categorie": "abstrait",
-  "echo": "Sous ce ciel gris, ce rythme de gris et de blancs semble battre la mesure.",
-  "meteo": {
-   "temp": 11,
-   "temp_ressentie": 8,
-   "temp_max": 16,
-   "temp_min": 4,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 50,
-   "vent_kmh": 5,
-   "humidite_pct": 60,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-24T07:13:44.106Z"
- },
  "TOKYO+2026-10-25": {
   "id": "kandinsky-improvisation-staedel",
   "artiste": "Vassily Kandinsky",
@@ -8538,5 +8398,105 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-23T15:44:24.242Z"
+ },
+ "GENÈVE+2026-12-24": {
+  "id": "malevitch-carre-noir",
+  "artiste": "Kazimir Malevitch",
+  "categorie": "abstrait",
+  "echo": "Sous ce ciel plombé, le noir de Malevitch est de saison.",
+  "meteo": {
+   "temp": 5,
+   "temp_ressentie": 3,
+   "temp_max": 9,
+   "temp_min": 2,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 0,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-24T02:29:39.432Z"
+ },
+ "PARIS+2026-12-24": {
+  "id": "malevitch-croix-noire",
+  "artiste": "Kazimir Malevitch",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, la Croix noire ne demande rien.",
+  "meteo": {
+   "temp": 9,
+   "temp_ressentie": 7,
+   "temp_max": 11,
+   "temp_min": 8,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 90,
+   "vent_kmh": 10,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-24T02:29:39.432Z"
+ },
+ "LONDRES+2026-12-24": {
+  "id": "whistler-cremorne-gardens",
+  "artiste": "James McNeill Whistler",
+  "categorie": "figuratif",
+  "echo": "Sous ce ciel gris, ce nocturne feutré paraît presque naturel.",
+  "meteo": {
+   "temp": 12,
+   "temp_ressentie": 9,
+   "temp_max": 13,
+   "temp_min": 10,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 15,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-24T02:29:39.432Z"
+ },
+ "ROME+2026-12-24": {
+  "id": "hammershoi-soleil-sur-le-plancher",
+  "artiste": "Vilhelm Hammershøi",
+  "categorie": "figuratif",
+  "echo": "Ce soleil d'aujourd'hui, entrant par une fenêtre, dessine les mêmes rectangles sur le sol.",
+  "meteo": {
+   "temp": 9,
+   "temp_ressentie": 7,
+   "temp_max": 13,
+   "temp_min": 4,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 30,
+   "vent_kmh": 5,
+   "humidite_pct": 70,
+   "code_wmo": 1,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-24T02:29:39.432Z"
+ },
+ "AMSTERDAM+2026-12-24": {
+  "id": "monet-gare-saint-lazare-train-de-normandie",
+  "artiste": "Claude Monet",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, la vapeur des trains de Monet.",
+  "meteo": {
+   "temp": 11,
+   "temp_ressentie": 7,
+   "temp_max": 12,
+   "temp_min": 11,
+   "precip_mm": 4.5,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 25,
+   "humidite_pct": 90,
+   "code_wmo": 61,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-24T02:29:39.432Z"
  }
 }
