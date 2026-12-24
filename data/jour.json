@@ -8498,5 +8498,25 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-24T02:29:39.432Z"
+ },
+ "NEW YORK+2026-12-24": {
+  "id": "caillebotte-rue-de-paris-temps-de-pluie",
+  "artiste": "Gustave Caillebotte",
+  "categorie": "figuratif",
+  "echo": "La pluie d'aujourd'hui donne aux trottoirs de la ville ce même éclat de miroir.",
+  "meteo": {
+   "temp": 16,
+   "temp_ressentie": 13,
+   "temp_max": 18,
+   "temp_min": 12,
+   "precip_mm": 46.5,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 30,
+   "humidite_pct": 90,
+   "code_wmo": 65,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-24T10:09:32.331Z"
  }
 }
