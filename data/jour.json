@@ -1,144 +1,4 @@
 {
- "TOKYO+2026-10-25": {
-  "id": "kandinsky-improvisation-staedel",
-  "artiste": "Vassily Kandinsky",
-  "categorie": "abstrait",
-  "echo": "Sous cette pluie, cette barque à demi effacée semble prendre l'eau.",
-  "meteo": {
-   "temp": 21,
-   "temp_ressentie": 24,
-   "temp_max": 25,
-   "temp_min": 15,
-   "precip_mm": 7.5,
-   "neige_cm": 0,
-   "nuages_pct": 80,
-   "vent_kmh": 5,
-   "humidite_pct": 90,
-   "code_wmo": 61,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-24T16:33:16.262Z"
- },
- "GENÈVE+2026-10-25": {
-  "id": "beraud-boulevard-poissonniere-sous-la-pluie",
-  "artiste": "Jean Béraud",
-  "categorie": "figuratif",
-  "echo": "Sous cette pluie, le boulevard de Béraud est exactement le vôtre.",
-  "meteo": {
-   "temp": 12,
-   "temp_ressentie": 10,
-   "temp_max": 15,
-   "temp_min": 8,
-   "precip_mm": 10.5,
-   "neige_cm": 0,
-   "nuages_pct": 80,
-   "vent_kmh": 15,
-   "humidite_pct": 80,
-   "code_wmo": 80,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-24T22:26:02.604Z"
- },
- "PARIS+2026-10-25": {
-  "id": "ryder-travailleurs-de-la-mer",
-  "artiste": "Albert Pinkham Ryder",
-  "categorie": "figuratif",
-  "echo": "Sous ce ciel troué de lune, la barque de Ryder.",
-  "meteo": {
-   "temp": 14,
-   "temp_ressentie": 11,
-   "temp_max": 17,
-   "temp_min": 10,
-   "precip_mm": 5,
-   "neige_cm": 0,
-   "nuages_pct": 60,
-   "vent_kmh": 20,
-   "humidite_pct": 60,
-   "code_wmo": 2,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-24T22:26:02.604Z"
- },
- "ROME+2026-10-25": {
-  "id": "vermeer-la-ruelle",
-  "artiste": "Johannes Vermeer",
-  "categorie": "figuratif",
-  "echo": "Une journée calme dans une rue tranquille : c'est ce tableau.",
-  "meteo": {
-   "temp": 15,
-   "temp_ressentie": 13,
-   "temp_max": 19,
-   "temp_min": 9,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 60,
-   "vent_kmh": 5,
-   "humidite_pct": 50,
-   "code_wmo": 1,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-24T22:26:02.604Z"
- },
- "AMSTERDAM+2026-10-25": {
-  "id": "lautrec-au-moulin-rouge",
-  "artiste": "Henri de Toulouse-Lautrec",
-  "categorie": "figuratif",
-  "echo": "Quand il fait froid dehors, ce refuge de nuit parisien fait envie.",
-  "meteo": {
-   "temp": 12,
-   "temp_ressentie": 6,
-   "temp_max": 13,
-   "temp_min": 10,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 90,
-   "vent_kmh": 35,
-   "humidite_pct": 60,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-24T22:26:02.604Z"
- },
- "LONDRES+2026-10-25": {
-  "id": "lissitzky-proun-19d",
-  "artiste": "El Lissitzky",
-  "categorie": "abstrait",
-  "echo": "Par ce froid, ce gris et ce métal sont de saison.",
-  "meteo": {
-   "temp": 12,
-   "temp_ressentie": 6,
-   "temp_max": 13,
-   "temp_min": 9,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 20,
-   "vent_kmh": 25,
-   "humidite_pct": 50,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-25T01:03:58.024Z"
- },
- "NEW YORK+2026-10-25": {
-  "id": "turner-rome-moderne",
-  "artiste": "Joseph Mallord William Turner",
-  "categorie": "figuratif",
-  "echo": "Sous le soleil de New York aujourd'hui, ses couleurs paraissent plus vives.",
-  "meteo": {
-   "temp": 12,
-   "temp_ressentie": 9,
-   "temp_max": 18,
-   "temp_min": 2,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 0,
-   "vent_kmh": 5,
-   "humidite_pct": 40,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-25T06:02:21.248Z"
- },
  "TOKYO+2026-10-26": {
   "id": "hiroshige-averse-ohashi",
   "artiste": "Utagawa Hiroshige",
@@ -8538,5 +8398,105 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-24T17:40:37.965Z"
+ },
+ "GENÈVE+2026-12-25": {
+  "id": "bosch-adoration-des-mages",
+  "artiste": "Jérôme Bosch",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, cette étable ouverte sur l'hiver flamand paraît très réelle.",
+  "meteo": {
+   "temp": 7,
+   "temp_ressentie": 5,
+   "temp_max": 10,
+   "temp_min": 3,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 50,
+   "vent_kmh": 0,
+   "humidite_pct": 80,
+   "code_wmo": 45,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-25T03:00:55.682Z"
+ },
+ "PARIS+2026-12-25": {
+  "id": "mondrian-etude-pour-composition",
+  "artiste": "Piet Mondrian",
+  "categorie": "abstrait",
+  "echo": "Sous ce ciel blanc, cette étude discrète trouve sa place.",
+  "meteo": {
+   "temp": 12,
+   "temp_ressentie": 12,
+   "temp_max": 14,
+   "temp_min": 10,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 5,
+   "humidite_pct": 90,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-25T03:00:55.682Z"
+ },
+ "LONDRES+2026-12-25": {
+  "id": "guo-xi-vieux-arbres-lointain-plat",
+  "artiste": "Guo Xi",
+  "categorie": "figuratif",
+  "echo": "Une journée calme, lointaine, à la manière des Song.",
+  "meteo": {
+   "temp": 13,
+   "temp_ressentie": 11,
+   "temp_max": 14,
+   "temp_min": 12,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 80,
+   "vent_kmh": 10,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-25T03:00:55.682Z"
+ },
+ "ROME+2026-12-25": {
+  "id": "lundstrom-composition-1",
+  "artiste": "Vilhelm Lundstrøm",
+  "categorie": "abstrait",
+  "echo": "Ce froid sec va bien à cette œuvre sans fioritures.",
+  "meteo": {
+   "temp": 9,
+   "temp_ressentie": 7,
+   "temp_max": 13,
+   "temp_min": 2,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 80,
+   "vent_kmh": 5,
+   "humidite_pct": 70,
+   "code_wmo": 2,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-25T03:00:55.682Z"
+ },
+ "AMSTERDAM+2026-12-25": {
+  "id": "schwitters-das-undbild",
+  "artiste": "Kurt Schwitters",
+  "categorie": "abstrait",
+  "echo": "Sous ce ciel gris, ces bruns et ces gris de rue sont de saison.",
+  "meteo": {
+   "temp": 13,
+   "temp_ressentie": 11,
+   "temp_max": 13,
+   "temp_min": 12,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 100,
+   "vent_kmh": 15,
+   "humidite_pct": 90,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-25T03:00:55.682Z"
  }
 }
