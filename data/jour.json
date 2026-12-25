@@ -8518,5 +8518,25 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-25T10:18:23.478Z"
+ },
+ "TOKYO+2026-12-26": {
+  "id": "kandinsky-petits-mondes-xii",
+  "artiste": "Vassily Kandinsky",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, la netteté de la pointe sèche est de saison.",
+  "meteo": {
+   "temp": 5,
+   "temp_ressentie": 1,
+   "temp_max": 7,
+   "temp_min": 1,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 50,
+   "vent_kmh": 10,
+   "humidite_pct": 40,
+   "code_wmo": 2,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-25T22:46:47.563Z"
  }
 }
