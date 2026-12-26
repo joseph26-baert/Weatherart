@@ -8498,5 +8498,25 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-26T02:55:32.408Z"
+ },
+ "NEW YORK+2026-12-26": {
+  "id": "hammershoi-soleil-sur-le-plancher",
+  "artiste": "Vilhelm Hammershøi",
+  "categorie": "figuratif",
+  "echo": "Ce soleil d'aujourd'hui, entrant par une fenêtre, dessine les mêmes rectangles sur le sol.",
+  "meteo": {
+   "temp": 3,
+   "temp_ressentie": -1,
+   "temp_max": 6,
+   "temp_min": 0,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 30,
+   "vent_kmh": 15,
+   "humidite_pct": 80,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-26T09:46:07.644Z"
  }
 }
