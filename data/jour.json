@@ -8518,5 +8518,25 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-27T07:05:43.896Z"
+ },
+ "TOKYO+2026-12-28": {
+  "id": "bosch-adoration-des-mages",
+  "artiste": "Jérôme Bosch",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, cette étable ouverte sur l'hiver flamand paraît très réelle.",
+  "meteo": {
+   "temp": 6,
+   "temp_ressentie": 2,
+   "temp_max": 10,
+   "temp_min": -1,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 0,
+   "vent_kmh": 5,
+   "humidite_pct": 50,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-27T19:39:46.409Z"
  }
 }
