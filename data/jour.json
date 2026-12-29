@@ -8498,5 +8498,25 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-29T01:01:32.923Z"
+ },
+ "NEW YORK+2026-12-29": {
+  "id": "lissitzky-proun-19d",
+  "artiste": "El Lissitzky",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, ce gris et ce métal sont de saison.",
+  "meteo": {
+   "temp": 4,
+   "temp_ressentie": 0,
+   "temp_max": 6,
+   "temp_min": 2,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 40,
+   "vent_kmh": 15,
+   "humidite_pct": 80,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-29T08:14:28.877Z"
  }
 }
