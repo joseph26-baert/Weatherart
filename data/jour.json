@@ -1,144 +1,4 @@
 {
- "TOKYO+2026-10-30": {
-  "id": "caravage-les-musiciens",
-  "artiste": "Le Caravage",
-  "categorie": "figuratif",
-  "echo": "Par cette douceur, on entendrait presque le luth qu'on accorde.",
-  "meteo": {
-   "temp": 17,
-   "temp_ressentie": 17,
-   "temp_max": 22,
-   "temp_min": 12,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 50,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 2,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-29T20:14:09.915Z"
- },
- "GENÈVE+2026-10-30": {
-  "id": "guo-xi-vieux-arbres-lointain-plat",
-  "artiste": "Guo Xi",
-  "categorie": "figuratif",
-  "echo": "Une journée calme, lointaine, à la manière des Song.",
-  "meteo": {
-   "temp": 11,
-   "temp_ressentie": 8,
-   "temp_max": 12,
-   "temp_min": 9,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 80,
-   "vent_kmh": 10,
-   "humidite_pct": 70,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-30T00:52:40.436Z"
- },
- "PARIS+2026-10-30": {
-  "id": "kandinsky-paysage-deux-peupliers",
-  "artiste": "Vassily Kandinsky",
-  "categorie": "abstrait",
-  "echo": "Sous ce soleil, les jaunes et les rouges de Kandinsky chantent.",
-  "meteo": {
-   "temp": 11,
-   "temp_ressentie": 9,
-   "temp_max": 15,
-   "temp_min": 6,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 0,
-   "vent_kmh": 10,
-   "humidite_pct": 70,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-30T00:52:40.436Z"
- },
- "LONDRES+2026-10-30": {
-  "id": "turner-rome-moderne",
-  "artiste": "Joseph Mallord William Turner",
-  "categorie": "figuratif",
-  "echo": "Sous le soleil de Londres aujourd'hui, ses couleurs paraissent plus vives.",
-  "meteo": {
-   "temp": 13,
-   "temp_ressentie": 12,
-   "temp_max": 16,
-   "temp_min": 11,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 10,
-   "vent_kmh": 10,
-   "humidite_pct": 80,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-30T00:52:40.436Z"
- },
- "ROME+2026-10-30": {
-  "id": "cezanne-nature-morte-aux-pommes-getty",
-  "artiste": "Paul Cézanne",
-  "categorie": "figuratif",
-  "echo": "Sous ce ciel gris, la lumière calme de Cézanne sur les fruits.",
-  "meteo": {
-   "temp": 16,
-   "temp_ressentie": 15,
-   "temp_max": 20,
-   "temp_min": 9,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 70,
-   "vent_kmh": 5,
-   "humidite_pct": 70,
-   "code_wmo": 2,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-30T00:52:40.436Z"
- },
- "AMSTERDAM+2026-10-30": {
-  "id": "freundlich-composition-1937",
-  "artiste": "Otto Freundlich",
-  "categorie": "abstrait",
-  "echo": "Sous ce ciel gris, le noir et blanc de Freundlich est de saison.",
-  "meteo": {
-   "temp": 13,
-   "temp_ressentie": 11,
-   "temp_max": 14,
-   "temp_min": 10,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 90,
-   "vent_kmh": 10,
-   "humidite_pct": 80,
-   "code_wmo": 3,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-30T00:52:40.436Z"
- },
- "NEW YORK+2026-10-30": {
-  "id": "hiroshige-jardin-de-pruniers-kamata",
-  "artiste": "Utagawa Hiroshige",
-  "categorie": "figuratif",
-  "echo": "Sous ce soleil pâle, ces fleurs roses ont l'air de trembler.",
-  "meteo": {
-   "temp": 16,
-   "temp_ressentie": 13,
-   "temp_max": 22,
-   "temp_min": 8,
-   "precip_mm": 0,
-   "neige_cm": 0,
-   "nuages_pct": 0,
-   "vent_kmh": 15,
-   "humidite_pct": 60,
-   "code_wmo": 0,
-   "is_day": 1
-  },
-  "fixe_le": "2026-10-30T07:02:26.765Z"
- },
  "TOKYO+2026-10-31": {
   "id": "ancher-mere-dans-la-piece-rouge",
   "artiste": "Anna Ancher",
@@ -8618,5 +8478,45 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-29T23:28:39.259Z"
+ },
+ "LONDRES+2026-12-30": {
+  "id": "monet-gare-saint-lazare-train-de-normandie",
+  "artiste": "Claude Monet",
+  "categorie": "figuratif",
+  "echo": "Par ce froid, la vapeur des trains de Monet.",
+  "meteo": {
+   "temp": 9,
+   "temp_ressentie": 5,
+   "temp_max": 11,
+   "temp_min": 5,
+   "precip_mm": 1,
+   "neige_cm": 0,
+   "nuages_pct": 80,
+   "vent_kmh": 15,
+   "humidite_pct": 80,
+   "code_wmo": 3,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-30T06:05:15.885Z"
+ },
+ "NEW YORK+2026-12-30": {
+  "id": "mondrian-composition-ii-rouge-bleu-jaune",
+  "artiste": "Piet Mondrian",
+  "categorie": "abstrait",
+  "echo": "Par ce froid sec, cette rigueur fait du bien.",
+  "meteo": {
+   "temp": 3,
+   "temp_ressentie": -2,
+   "temp_max": 5,
+   "temp_min": 0,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 20,
+   "vent_kmh": 15,
+   "humidite_pct": 80,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-30T06:05:15.885Z"
  }
 }
