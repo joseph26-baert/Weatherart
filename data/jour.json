@@ -8498,5 +8498,25 @@
    "is_day": 1
   },
   "fixe_le": "2026-12-31T02:32:47.870Z"
+ },
+ "NEW YORK+2026-12-31": {
+  "id": "moholy-nagy-composition-a-xx",
+  "artiste": "László Moholy-Nagy",
+  "categorie": "abstrait",
+  "echo": "Par ce froid, ce constructivisme calme convient.",
+  "meteo": {
+   "temp": 3,
+   "temp_ressentie": -1,
+   "temp_max": 6,
+   "temp_min": -1,
+   "precip_mm": 0,
+   "neige_cm": 0,
+   "nuages_pct": 40,
+   "vent_kmh": 5,
+   "humidite_pct": 70,
+   "code_wmo": 0,
+   "is_day": 1
+  },
+  "fixe_le": "2026-12-31T10:39:00.686Z"
  }
 }
